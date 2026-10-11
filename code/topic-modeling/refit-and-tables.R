@@ -67,11 +67,11 @@ wcmp <- tryCatch({
   m <- merge(neww, oldw, by="topic_number", suffixes=c(".new",".old"))
   same <- mean(mapply(function(a,b) identical(a,b),
             m[,paste0("token_",1:5,".new")], m[,paste0("token_",1:5,".old")]))
-  cat(sprintf("   top-word match (prob, tokens 1-5): %.1f%% of topic-cells identical\n", 100*same))
+  cat(sprintf("   top-word match (prob, tokens 1-5): %.1f%% of word-rank columns identical across all topics\n", 100*same))
   same
 }, error=function(e){ cat("   top-word compare skipped:", conditionMessage(e), "\n"); NA })
 
-cat("   GATE:", if (gate_ok) "PASS — matches reference dimensions, metrics and top words" else
+cat("   GATE:", if (gate_ok) "PASS — matches reference dimensions and mean quality metrics" else
                               "*** CHECK MANUALLY — values differ ***", "\n")
 if (!isTRUE(gate_ok) || !isTRUE(wcmp == 1)) {
   stop("Reference model or top-word check failed; no outputs written")

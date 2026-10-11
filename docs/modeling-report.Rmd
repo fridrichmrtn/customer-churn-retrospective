@@ -15,13 +15,14 @@ In the opening section, we load required libraries, import transformed CSV files
 
 ```{r setup, include=FALSE}
 repo_root <- normalizePath("..")
-knitr::opts_knit$set(root.dir=repo_root)
-dir.create(file.path(repo_root, "generated/notebook"), recursive=TRUE, showWarnings=FALSE)
-knitr::opts_chunk$set(fig.path="generated/notebook/figures/",
-  cache.path="generated/notebook/cache/")
+notebook_dir <- file.path(repo_root, "generated/notebook")
+knitr::opts_knit$set(root.dir=repo_root, base.dir=notebook_dir)
+dir.create(notebook_dir, recursive=TRUE, showWarnings=FALSE)
+knitr::opts_chunk$set(fig.path="figures/",
+  cache.path=paste0(file.path(notebook_dir, "cache"), "/"))
 require(stm, quietly=T)
-source("code/topic-modeling/loading.R")
-source("code/topic-modeling/modeling.R")
+source(file.path(repo_root, "code/topic-modeling/loading.R"))
+source(file.path(repo_root, "code/topic-modeling/modeling.R"))
 
 formula = as.formula("~year+avg_citation_count+year*avg_citation_count")
 ```
@@ -63,7 +64,7 @@ This section deals with several steps; we define the structural topic model util
 
 ### Hyperparameter sweep
 
-In the next code chunk, we employ multi-objective grid-search optimization to find viable candidate models. The evaluation metrics involve exclusivity and semantic coherence. Consequently, L2 distance from the utopia point is estimated, and ten viable models are selected (see in violet). The properties of candidate models are exported and examined separately - the best model is presented over the next couple of sections.
+In the next code chunk, we employ multi-objective grid-search optimization to find viable candidate models. The evaluation metrics involve exclusivity and semantic coherence. Consequently, L2 distance from the utopia point is estimated, and ten viable models are selected (see in violet). The properties of candidate models are exported and examined separately - the selected K=47 model is presented over the next couple of sections.
 
 ```{r sweep_tradeoff, cache=T, fig.width=8, fig.height=5, fig.align="center"}
 formula = as.formula("~year+avg_citation_count+year*avg_citation_count")
@@ -162,4 +163,4 @@ The dendrogram groups topics by their distances under the historical Ward linkag
 plot_jsd_net(jsd_mat, stm_model)
 ```
 
-Here we plot out JSD matrix using network, where each node represents topic and its size topical prevalence. Edge stands for distance between two topics, with its width representing distance (stronger tie - closer topics). In addition we apply community detection algorithm based on fast greedy modularity maximization algorithm. We see that from that perspective (1) and (2) groups are approximately merged within the violet community, and the rest forms a yellow one.
+Here we plot out JSD matrix using network, where each node represents topic and its size topical prevalence. Edge stands for distance between two topics, with its width representing distance (stronger tie - closer topics). In addition we apply community detection algorithm based on fast greedy modularity maximization algorithm. Node colors show the communities found by that algorithm.

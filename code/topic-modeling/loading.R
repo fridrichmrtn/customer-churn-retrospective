@@ -1,6 +1,11 @@
 # DATA LOADING
 
 get_data = function(data_dir){
+  for (pkg in c("tm", "NLP")) {
+    if (!requireNamespace(pkg, quietly=TRUE))
+      stop("Missing text-processing package: ", pkg,
+           "; install tm and NLP as described in docs/reproduction.md")
+  }
   require(magrittr, quietly=T)
   require(data.table, quietly=T) %>% suppressPackageStartupMessages()
   require(janitor) %>% suppressPackageStartupMessages()

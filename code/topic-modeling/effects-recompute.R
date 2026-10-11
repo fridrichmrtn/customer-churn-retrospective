@@ -45,8 +45,7 @@ coef_table <- function(ee, labs, terms) {
 }
 
 # =============================================================================
-# GATE -- is stm 1.3.8 behaviourally equivalent to the 1.3.6 run that produced
-# ee-K47.rds?
+# GATE -- compare the current estimator with the saved uncentered effects.
 #
 # estimateEffect draws theta from the variational posterior, so its output is
 # stochastic: a fixed tolerance would only test whether the RNG stream is
@@ -71,19 +70,19 @@ stopifnot(identical(g_new[, c("topic_number", "term")], g_old[, c("topic_number"
           identical(g_new[, c("topic_number", "term")], g_alt[, c("topic_number", "term")]))
 
 noise   <- max(abs(g_new$estimate - g_alt$estimate))   # within-version, seed 47 vs 48
-d_est   <- max(abs(g_new$estimate - g_old$estimate))   # across versions, 1.3.8 vs 1.3.6
+d_est   <- max(abs(g_new$estimate - g_old$estimate))   # current vs saved
 d_se    <- max(abs(g_new$se       - g_old$se))
 worst_t <- max(abs(g_new$estimate - g_old$estimate) / g_old$se)  # in units of the coef's own SE
 
 cat(sprintf("   within-version noise (seed 47 vs 48) : max |Δ est| = %.3e\n", noise))
-cat(sprintf("   across-version (1.3.8 vs saved 1.3.6): max |Δ est| = %.3e  (ratio %.2f)\n",
+cat(sprintf("   current vs saved: max |Δ est| = %.3e  (ratio %.2f)\n",
             d_est, d_est / noise))
 cat(sprintf("   max |Δ se| = %.3e | largest shift = %.4f of that coefficient's own SE\n",
             d_se, worst_t))
 
 gate_ok <- (d_est <= noise) && (worst_t < 0.05)
 cat("   GATE:", if (gate_ok)
-      "PASS -- version difference is inside the estimator's own simulation noise" else
+      "PASS -- current vs saved difference is inside the estimator's simulation noise" else
       "*** FAIL -- exceeds simulation noise, STOP and report ***", "\n\n")
 if (!gate_ok) {
   stop("__EFFECTS_RECOMPUTE_ABORTED__ gate_ok=FALSE; no outputs written")

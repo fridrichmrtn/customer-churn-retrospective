@@ -18,7 +18,7 @@ This uses only Python's standard library. It reads the supplied CSVs and checks 
 sha256sum --check checksums.sha256
 ```
 
-The reference results contain 141 coefficient rows, 141 contrast rows, 57 focal contrast rows, and coherence and prevalence values for all 47 topics. See [the results dictionary](docs/results.md) for columns, units and interpretation.
+The reference results contain 141 coefficient rows, 141 contrast rows, 57 contrast rows in the historical focal subset, and coherence and prevalence values for all 47 topics. The historical focal subset is not an exact export of manuscript Table 2; all Table 2 topics are available in the full contrast table. See [the results dictionary](docs/results.md) for columns, units and interpretation.
 
 ## Reproduction
 
@@ -26,7 +26,7 @@ The reference results contain 141 coefficient rows, 141 contrast rows, 57 focal 
 
 PDFs, abstracts, extracted full text, database exports and fitted model objects are not distributed. Readers supply their own PDFs using `data/meta-data/article-manifest.csv` to identify each article. Reconstructing the corpus and refitting can produce a different model. The compatibility gates stop output writes when their checks fail; passing them does not establish that a refit is identical to the original model. The frozen reference CSVs remain the manuscript evidence.
 
-`renv.lock` records the historical R environment. Python dependencies are only partly versioned; the original spaCy model is pinned to 3.1.0, and text processing requires a compatible CUDA GPU environment. Real OCR, GPU processing, model fitting and notebook rendering were not rerun for this package.
+`renv.lock` records the historical R environment but omits the `tm` and `NLP` packages required by `stm::textProcessor`. Install these separately after restoration, following the reproduction guide; their original versions were not recorded. Python dependencies are only partly versioned; the original spaCy model is pinned to 3.1.0, and text processing requires a compatible CUDA GPU environment. Real OCR, GPU processing, model fitting and notebook rendering were not rerun for this package.
 
 ## Files
 

@@ -82,7 +82,9 @@ class PackageTests(unittest.TestCase):
             stub.chmod(0o755)
             output = ingestion.pdf2txt(pdf, directory / "output text", stub, language)
             self.assertEqual(output.read_text(), "stub OCR text")
-            stub.write_text("#!/usr/bin/env python3\nraise SystemExit(2)\n")
+            stub.write_text("#!/usr/bin/env python3\nimport sys\nfrom pathlib import Path\n"
+                            "output = next(a.split('=', 1)[1] for a in sys.argv if a.startswith('-sOutputFile='))\n"
+                            "Path(output).write_text('partial OCR output')\nraise SystemExit(2)\n")
             with self.assertRaises(subprocess.CalledProcessError):
                 ingestion.pdf2txt(pdf, output.parent, stub, language)
             self.assertEqual(output.read_text(), "stub OCR text")
