@@ -1,0 +1,3 @@
+("customer churn" OR "customer attrition" OR "customer defection" OR "customer retention") AND
+("prediction" OR "forecasting"  OR "modeling" OR "machine learning" OR "data mining") AND
+("electronic commerce" OR "e-commerce" OR "internet" or "web" or "online")

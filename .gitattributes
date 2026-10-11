@@ -1,0 +1,5 @@
+* text eol=lf
+# Retain the exact bytes of frozen results and third-party environment files.
+/data/** -text
+/renv.lock -text
+/renv/activate.R -text

@@ -1,0 +1,165 @@
+---
+title: "Churn prediction research - topic modeling report"
+output: github_document
+---
+
+> Martin Fridrich 10/2021
+
+This is the historical exploratory notebook source, cleaned for the research package. It has not been rendered for this release. Rendering runs an expensive K=20:100 sweep and fits a model; it is optional and requires reconstructed texts. Original topic labels and modeling settings are preserved. Its exploratory effect simulation uses 250 draws; use the centered reference CSVs for manuscript evidence.
+
+The sections below examine transformed articles, exploratory model selection, topic interpretation and visualization.
+
+## Data processing & analysis
+
+In the opening section, we load required libraries, import transformed CSV files, construct objects suitable for downstream STM models, and present some of the fundamental characteristics. Most of the pre-processing is handled by Python routines located in `/code/preprocessing/`, where we transform both texts and covariates. We focus solely on articles written in English, published between 2000-2021. The text analysis is built around universal parts of speech, namely `VERB`, `ADJ` and `NOUNS`.
+
+```{r setup, include=FALSE}
+repo_root <- normalizePath("..")
+knitr::opts_knit$set(root.dir=repo_root)
+dir.create(file.path(repo_root, "generated/notebook"), recursive=TRUE, showWarnings=FALSE)
+knitr::opts_chunk$set(fig.path="generated/notebook/figures/",
+  cache.path="generated/notebook/cache/")
+require(stm, quietly=T)
+source("code/topic-modeling/loading.R")
+source("code/topic-modeling/modeling.R")
+
+formula = as.formula("~year+avg_citation_count+year*avg_citation_count")
+```
+
+```{r, warning=F}
+processed = get_data("generated")
+doc = processed$documents
+voc = processed$vocab
+meta = processed$meta
+```
+
+Now, we extract & examine selected properties of the processed papers, we start with covariates, ie., distribution of the articles across the years & their average citation per year.
+
+```{r year_histogram, fig.width=8, fig.height=5, fig.align="center"}
+# docs per year
+par(mfrow=c(1,2))
+plot_covs(meta)
+```
+
+In the plot above, we can see a steady incline, however, the last year is not complete. The normalized citation count is right-skewed, we capped the values at 20 to account for outlying observations. The exploration continues with a quick look at length of processed documents in terms of characters & tokens.
+
+```{r char_tok_histograms, fig.width=8, fig.height=5, fig.align="center"}
+par(mfrow=c(1,2))
+plot_chars(meta)
+```
+
+From the left plot, we can see that approx. half of the reconstructed texts are shorter than 20000 chars. The right chart shows that 75 % of the texts consist of 4000 words or less. As a result, we have smaller, representative & hopefully less cluttered texts, when compared to the raw documents. Now, let's take a peek at the token properties.
+
+```{r tok_bars, fig.width=8, fig.height=5, fig.align="center"}
+par(mfrow=c(1,2))
+plot_toks(doc, voc)
+```
+
+The first plot (left) describes log10 of frequency per token; the distribution is right-skewed, 50 % of the entities are not witnessed more than 200 times. In the second plot (right), one can see the most common word tokens. The popular tokens related to general sentence composition are successfully removed, prevalent words appear to be related to either `customer churn` or `predictive modeling` domains.
+
+## Topic modeling
+
+This section deals with several steps; we define the structural topic model utilizing covariate formula `~ year+avg_citation_count+year*avg_citation_count`. We estimate topical prevalence as linear in time and citations, and allow for the first-order interactions. In addition we employ straightforward optimization to estimate a suitable number of topics. We also present tools to aid human comprehension of the model.
+
+### Hyperparameter sweep
+
+In the next code chunk, we employ multi-objective grid-search optimization to find viable candidate models. The evaluation metrics involve exclusivity and semantic coherence. Consequently, L2 distance from the utopia point is estimated, and ten viable models are selected (see in violet). The properties of candidate models are exported and examined separately - the best model is presented over the next couple of sections.
+
+```{r sweep_tradeoff, cache=T, fig.width=8, fig.height=5, fig.align="center"}
+formula = as.formula("~year+avg_citation_count+year*avg_citation_count")
+sweep_df = get_stm_sweep(doc,voc,meta, formula, 20:100)
+plot_stm_sweep(sweep_df)
+```
+
+Let's build the selected topic model based on 47 topics and explore its characteristics.
+
+```{r final_model, cache=T}
+n_topics = 47
+stm_model = stm(documents=doc, vocab=voc, data=meta, prevalence=formula,
+  verbose=F, K=n_topics, seed=n_topics, max.em.its=750, init.type="LDA")
+
+toprint = sprintf("We fit a topic model with %i topics, %i documents and a %i word dictionary. \n
+  In addition, the model's semantic coherence is %f and its exclusivity is %f. \n",
+  n_topics, stm_model$settings$dim$N, stm_model$settings$dim$V,
+  mean(semanticCoherence(stm_model, doc)), mean(exclusivity(stm_model)))
+cat(toprint)
+```
+
+### Labels
+
+First, we try to describe the topics with relevant tokens & texts. There are, however, several perspective of identifying representative tokens within a latent factor. Besides the observed probability, we include `frex`, `lift`, and `score` indicators to get descriptive lemmas (see the [vignette](https://cran.r-project.org/web/packages/stm/vignettes/stmVignette.pdf)). Examples are presented below.
+
+```{r}
+imp_word_df = get_stm_words(stm_model)
+imp_word_df %>%
+  write.csv(file="generated/notebook/representative-words.csv", row.names=F)
+imp_word_df %>% head(15) %>% as_tibble()
+```
+
+Furthermore, latent factors are examined from the perspective of the most representative documents. For each topic, we extract only 3 documents with the highest prevalence. For each doc, relevant meta-data are printed.
+
+```{r}
+imp_doc_df = get_stm_docs(stm_model, meta, 1:n_topics)
+imp_doc_df %>%
+  write.csv(file="generated/notebook/representative-docs.csv", row.names=F)
+imp_doc_df %>% head() %>% as_tibble()
+```
+
+After careful examination, we propose relevant topic labels below.
+
+```{r}
+#topic_labs = sapply(1:n_topics, function(x) paste0("T",x))
+topic_labs = c("survey studies","customer satisfaction and loyalty","data mining","attitudes and behavior","statistical methods","economic performance","clustering techniques","datasets","customer relationship management","employee engagement","classification performance","structural equation modeling","comparing performance","social network analysis","sales forecasting","rule-based learning","service quality","survival modeling","ensemble learning","decision modeling","acquisition and retention value","probabilistic modeling","natural language processing","attributes","gaming industry","tourism and hospitality","pricing strategy","e-commerce industry","customer segmentation","image and brand","value creation","cloud infrastructure","strategic orientation","feature selection","loyalty program","supply-chain","customer retention","purchasing behavior","mobile services","support vector machines","neural networks","data and modeling","telco industry","switching behavior","class imbalance","churn analysis and prediction","banking industry")
+topic_labs_up = sapply(topic_labs, toupper)
+```
+
+
+### Prevalence
+
+Now, let's examine the topical prevalence of the topics.
+
+```{r topic_prevalence, fig.width=10, fig.height=8, fig.align="center"}
+plot_stm_prevalance(stm_model, topic_labs)
+```
+
+We see that the general shape of prevalence is right-skewed with the most prevalent topic being `customer retention` with the prevalence of ~ 6 %. Interestingly, we can group observed topics to higher-level facets of customer churn prediction such as modeling process (`data mining`, `churn analysis and prediction`, `feature selection`, `neural networks`), customer retention management (`customer retention`, `service quality`, `customer relationship management`, `customer satisfaction and loyalty`), industry (`telco`, `tourism and hospitality`, `banking`) or others (`survey studies`).
+
+### Covariates
+
+The structural topic models stand out to include external covariates to explain the observed topical prevalence. Thus, in the following code chunks, we present captured relationships.
+
+```{r year_trend, fig.width=13, fig.height=55, fig.align="center"}
+estimate_effects_formula = as.formula(paste0(c("1:n_topics",formula), collapse=""))
+estimate_effects = estimateEffect(estimate_effects_formula, stm_model,
+  meta=meta, documents=doc, uncertainty="Global", nsims=250)
+plot_stm_covs("year", estimate_effects, stm_model, topic_labs, 1:n_topics)
+```
+
+The charts display associations between publication year and estimated topic proportion. They do not identify causal changes.
+
+Now, let's take a look at the relationship between topical prevalence and average citations per year.
+
+```{r citation_prevalence, fig.width=13, fig.height=55, fig.align="center"}
+plot_stm_covs("avg_citation_count", estimate_effects, stm_model, topic_labs, 1:n_topics)
+```
+
+These exploratory plots use the historical uncentered effects. The supplied centered CSVs and `effects-recompute.R` provide the canonical coefficient and contrast tables.
+
+### Similarity
+
+The topic model allows for calculating similarity between topics; we use square root of JSD divergence - value near zero suggest that both subjects are likely to be discussed within one doc. Firstly, we construct the distance matrix and examine its contents using a hierarchical clustering with Ward linkage.
+
+```{r jsd_tree, fig.width=10, fig.height=10, message=F, warning=F}
+# calculate and plot
+jsd_mat = get_jsd_mat(stm_model, topic_labs)
+plot_jsd_tree(jsd_mat)
+```
+
+The dendrogram groups topics by their distances under the historical Ward linkage calculation.
+
+
+```{r jsd_network, fig.width=8, fig.height=7, fig.align="center", message=F, warning=F}
+plot_jsd_net(jsd_mat, stm_model)
+```
+
+Here we plot out JSD matrix using network, where each node represents topic and its size topical prevalence. Edge stands for distance between two topics, with its width representing distance (stronger tie - closer topics). In addition we apply community detection algorithm based on fast greedy modularity maximization algorithm. We see that from that perspective (1) and (2) groups are approximately merged within the violet community, and the rest forms a yellow one.

@@ -1,0 +1,25 @@
+/generated/
+/.venv/
+__pycache__/
+*.py[cod]
+.Rhistory
+.RData
+/renv/library/
+/renv/staging/
+/renv/cache/
+/renv/local/
+.env
+.env.*
+.DS_Store
+# Local tooling and internal writing are outside this research package.
+/.claude/
+/.codex/
+/.agents/
+/AGENTS.md
+/CLAUDE.md
+/paper/
+/review/
+/working/
+*.pdf
+*.rds
+*.RDS

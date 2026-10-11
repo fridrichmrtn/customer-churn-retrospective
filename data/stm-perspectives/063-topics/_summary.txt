@@ -1,0 +1,4 @@
+We fit a topic model with 63 topics, 545 documents and a 
+    2440 word dictionary. 
+ In addition, the model's semantic coherence is -27.693354
+    and its exclusivity is 9.758899. 

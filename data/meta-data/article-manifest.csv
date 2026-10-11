@@ -1,0 +1,603 @@
+doc_id,doi,title,journal,year,citation_count,modeled
+3,10.1080/15332667.2015.1091636,A Brazilian Experience of Customer Retention and Its Key Drivers in Banking Service Rendering,JOURNAL OF RELATIONSHIP MARKETING,2015,4.0,true
+6,,A Hybrid Data Mining Method for Customer Churn Prediction,ENGINEERING TECHNOLOGY & APPLIED SCIENCE RESEARCH,2018,4.0,true
+9,10.1002/asmb.2276,A MCMC approach for modeling customer lifetime behavior using the COM-Poisson distribution,APPLIED STOCHASTIC MODELS IN BUSINESS AND INDUSTRY,2018,4.0,true
+12,,A Novel Framework for Customer Churn Prediction Using Rough Set Theory,PACIFIC BUSINESS REVIEW INTERNATIONAL,2018,0.0,true
+18,10.1080/15332667.2021.1889743,A Stacking-Based Data Mining Solution to Customer Churn Prediction,JOURNAL OF RELATIONSHIP MARKETING,2021,,true
+19,,A Study on Different Methods of Outlier Detection Algorithms in Data Mining,INTERNATIONAL JOURNAL OF COMPUTER INFORMATION SYSTEMS AND INDUSTRIAL MANAGEMENT APPLICATIONS,2020,,true
+20,,A Support Vector Machine approach for churn prediction in telecom industry,INFORMATION (JAPAN),2014,17.0,true
+21,10.1142/S2424922X17500073,A Survey of Evolution in Predictive Models and Impacting Factors in Customer Churn,ADVANCES IN DATA SCIENCE AND ADAPTIVE ANALYSIS,2017,8.0,true
+27,10.1287/mksc.1070.0328,A bivariate timing model of customer acquisition and retention,MARKETING SCIENCE,2008,43.0,true
+28,10.5373/JARDCS/V12I2/S20201118,A churn detection model in telecommunication using machine learning techniques,JOURNAL OF ADVANCED RESEARCH IN DYNAMICAL AND CONTROL SYSTEMS,2020,,false
+33,,A comparative analysis using Rstudio for churn prediction,INTERNATIONAL JOURNAL OF INNOVATIVE TECHNOLOGY AND EXPLORING ENGINEERING,2019,,true
+37,10.1016/j.dss.2021.113541,A competing risks model based on latent Dirichlet Allocation for predicting churn reasons,DECISION SUPPORT SYSTEMS,2021,1.0,true
+41,10.1108/08876040810862868,A cross-cultural examination of relationship strength in B2B services,JOURNAL OF SERVICES MARKETING,2008,106.0,true
+42,,A customer Churn prediction using Pearson correlation function and K nearest neighbor algorithm for telecommunication industry,INTERNATIONAL JOURNAL OF ADVANCES IN SOFT COMPUTING AND ITS APPLICATIONS,2019,2.0,true
+43,10.4156/jdcta.vol6.issue9.37,A customer churn analysis model in e-business environment,INTERNATIONAL JOURNAL OF DIGITAL CONTENT TECHNOLOGY AND ITS APPLICATIONS,2012,4.0,true
+51,10.1504/IJBIS.2015.069427,A data mining approach for turning potential customers into real ones in basket purchase analysis,INTERNATIONAL JOURNAL OF BUSINESS INFORMATION SYSTEMS,2015,9.0,true
+52,10.1108/09596110210436814,A data mining approach to developing the profiles of hotel customers,INTERNATIONAL JOURNAL OF CONTEMPORARY HOSPITALITY MANAGEMENT,2002,51.0,true
+57,10.1108/APJML-11-2015-0172,A fresh look at the role of switching cost in influencing customer loyalty: Empirical investigation using structural equation modelling analysis,ASIA PACIFIC JOURNAL OF MARKETING AND LOGISTICS,2016,14.0,true
+58,10.1007/s11129-009-9065-0,A generalized framework for estimating customer lifetime value when customer lifetimes are not observed,QUANTITATIVE MARKETING AND ECONOMICS,2009,30.0,true
+59,10.1007/978-3-319-11289-3_36,A genetic programming based framework for churn prediction in telecommunication industry,LECTURE NOTES IN COMPUTER SCIENCE (INCLUDING SUBSERIES LECTURE NOTES IN ARTIFICIAL INTELLIGENCE AND LECTURE NOTES IN BIOINFORMATICS),2014,14.0,true
+60,10.1007/s12517-020-05656-5,"A geospatial approach for telematics analysis: case study of Misri Shah telephone exchange service coverage area DHA phase-VI, Karachi, Pakistan",ARABIAN JOURNAL OF GEOSCIENCES,2020,,true
+63,10.1108/09685220910964018,A holistic framework for mCRM - Data mining perspective,INFORMATION MANAGEMENT AND COMPUTER SECURITY,2009,20.0,true
+64,10.1108/TQM-11-2015-0139,A holistic framework to embed good company practice for customer retention,TQM JOURNAL,2017,2.0,true
+65,10.5815/ijisa.2018.05.08,A hybrid approach for class imbalance problem in customer churn prediction: A novel extension to under-sampling,INTERNATIONAL JOURNAL OF INTELLIGENT SYSTEMS AND APPLICATIONS,2018,4.0,true
+68,10.18280/isi.240510,A hybrid prediction model for e-commerce customer churn based on logistic regression and extreme gradient boosting algorithm,INGENIERIE DES SYSTEMES D'INFORMATION,2019,2.0,true
+76,10.14257/ijmue.2015.10.7.22,A multi-layer perceptron approach for customer churn prediction,INTERNATIONAL JOURNAL OF MULTIMEDIA AND UBIQUITOUS ENGINEERING,2015,21.0,true
+77,,A new algorithm for enumerating all maximal cliques in complex network,"ADVANCED DATA MINING AND APPLICATIONS, PROCEEDINGS",2006,9.0,true
+90,,A performance study of dimensionality reduction techniques for telecommunication customer retention,JOURNAL OF ADVANCED RESEARCH IN DYNAMICAL AND CONTROL SYSTEMS,2019,,false
+95,10.1016/j.eswa.2021.114882,A proposed customer relationship framework based on information retrieval for effective Firms’ competitiveness,EXPERT SYSTEMS WITH APPLICATIONS,2021,,true
+98,10.1051/ro/2020131,A scenario-based optimization model for planning and redesigning the sale and after-sales services closed-loop supply chain,RAIRO - OPERATIONS RESEARCH,2021,,true
+99,10.1504/IJBIS.2019.099524,A study of feature selection techniques for predicting customer retention in telecommunication sector,INTERNATIONAL JOURNAL OF BUSINESS INFORMATION SYSTEMS,2019,5.0,true
+100,10.37418/amsj.9.6.76,A survey of employee and customer churn prediction methodologies,ADVANCES IN MATHEMATICS: SCIENTIFIC JOURNAL,2020,,true
+103,10.1504/IJPMB.2013.058271,A three-dimensional approach to customer retention in mobile phone services,INTERNATIONAL JOURNAL OF PROCESS MANAGEMENT AND BENCHMARKING,2013,5.0,true
+104,10.3969/j.issn.0253-2778.2017.08.008,A two-stage feature selection method based on Fisher’s ratio and prediction risk for telecom customer churn prediction,JOURNAL OF UNIVERSITY OF SCIENCE AND TECHNOLOGY OF CHINA,2017,,false
+107,10.2478/ijme-2021-0004,Acceptance of mobile loyalty cards in the German B2C consumer goods market,INTERNATIONAL JOURNAL OF MANAGEMENT AND ECONOMICS,2021,0.0,true
+108,10.14704/WEB/V17I2/WEB17057,Adagrad Optimizer with Elephant Herding Optimization based Hyper Parameter Tuned Bidirectional LSTM for Customer Churn Prediction in IoT Enabled Cloud Environment,WEBOLOGY,2020,,true
+109,10.1007/s11227-021-04021-x,Adaptive telecom churn prediction for concept-sensitive imbalance data streams,JOURNAL OF SUPERCOMPUTING,2021,,true
+110,10.1016/j.jairtraman.2017.10.007,Airline customer lifetime value estimation using data analytics supported by social network information,JOURNAL OF AIR TRANSPORT MANAGEMENT,2018,11.0,true
+111,10.1007/s12351-017-0356-z,Allocation of marketing budgets to maximize customer equity,OPERATIONAL RESEARCH,2020,1.0,true
+112,10.14257/ijsh.2015.9.3.04,Alone in the game: Dynamic spread of churn behavior in a large social network a longitudinal study in MMORPG,INTERNATIONAL JOURNAL OF SMART HOME,2015,1.0,true
+119,,An analysis of customer lifetime and design of an early prediction of customer churn using decision tree approach with HMM classifier (CUDA),JOURNAL OF ADVANCED RESEARCH IN DYNAMICAL AND CONTROL SYSTEMS,2019,,false
+124,10.1504/IJSS.2008.016085,An analysis of inactive accounts in securities corporations,INTERNATIONAL JOURNAL OF SERVICES AND STANDARDS,2008,2.0,true
+125,,An analytical study on churner behaviour of indian prepaid mobile services,INTERNATIONAL JOURNAL OF APPLIED ENGINEERING RESEARCH,2014,,false
+126,,An application of support vector machines for customer churn analysis: Credit card case,"ADVANCES IN NATURAL COMPUTATION, PT 2, PROCEEDINGS",2005,10.0,true
+129,10.35940/ijeat.F9147.088619,An effective architectural model for early churn prediction – NELCO,INTERNATIONAL JOURNAL OF ENGINEERING AND ADVANCED TECHNOLOGY,2019,,true
+130,,An effective classifier for predicting churn in telecommunication,JOURNAL OF ADVANCED RESEARCH IN DYNAMICAL AND CONTROL SYSTEMS,2019,9.0,true
+135,10.1016/j.ausmj.2010.07.005,An empirical analysis of the retention of dissatisfied business services customers using structural equation modelling,AUSTRALASIAN MARKETING JOURNAL,2010,14.0,true
+140,10.1504/IJBIS.2018.094695,An empirical examination of customer experience co-creation model in banking self service technologies,INTERNATIONAL JOURNAL OF BUSINESS INFORMATION SYSTEMS,2018,,true
+141,10.1108/APJML-07-2013-0086,"An empirical study on continuance intention of mobile social networking services: Integrating the IS success model, network externalities and flow theory",ASIA PACIFIC JOURNAL OF MARKETING AND LOGISTICS,2014,101.0,true
+143,10.1007/s41870-018-0248-3,An enhanced ensemble classifier for telecom churn prediction using cost based uplift modelling,INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY (SINGAPORE),2019,3.0,true
+145,,An experimental analysis of churn prediction techniques on real time datasets,INTERNATIONAL JOURNAL OF INNOVATIVE TECHNOLOGY AND EXPLORING ENGINEERING,2019,,false
+146,10.30534/ijeter/2019/177112019,An exposition of data mining techniques for customer churn in telecom sector,INTERNATIONAL JOURNAL OF EMERGING TRENDS IN ENGINEERING RESEARCH,2019,6.0,true
+151,10.1007/s40622-020-00261-7,An inclusive survey on machine learning for CRM: a paradigm shift,DECISION,2020,0.0,true
+152,,An intelligent customer retention system,"ADVANCES IN APPLIED ARTIFICIAL INTELLIGENCE, PROCEEDINGS",2006,0.0,true
+153,10.6138/JIT.2013.14.2.15,An intelligent transformation knowledge mining method based on extenics,JOURNAL OF INTERNET TECHNOLOGY,2013,20.0,true
+154,10.25103/jestr.132.07,An optimal ensemble classification for predicting Churn in telecommunication,JOURNAL OF ENGINEERING SCIENCE AND TECHNOLOGY REVIEW,2020,,true
+155,10.1108/03090560910946990,Analysing the effect of satisfaction and previous visits on tourist intentions to return,EUROPEAN JOURNAL OF MARKETING,2009,115.0,true
+157,,Analysis of marketing data to extract key factors of telecom churn management,AFRICAN JOURNAL OF BUSINESS MANAGEMENT,2011,2.0,true
+159,10.1504/IJECRM.2012.046470,Analytical CRM in banking and finance using SVM: A modified active learning-based rule extraction approach,INTERNATIONAL JOURNAL OF ELECTRONIC CUSTOMER RELATIONSHIP MANAGEMENT,2012,11.0,true
+160,10.1177/1094670510375603,Analytics for customer engagement,JOURNAL OF SERVICE RESEARCH,2010,227.0,true
+161,10.1108/BFJ-03-2021-0286,Antecedents and consequences of fast-food restaurant customers' perception of price fairness,BRITISH FOOD JOURNAL,2021,,true
+162,10.1108/APJML-06-2020-0397,Antecedents of smartphone brand switching: a push–pull–mooring framework,ASIA PACIFIC JOURNAL OF MARKETING AND LOGISTICS,2020,3.0,true
+163,,Application of a cost-sensitive method for churn prediction in telecommunication industry,JOURNAL OF SOUTHEAST UNIVERSITY (ENGLISH EDITION),2007,4.0,false
+164,10.1504/IJICT.2010.034976,Application of data mining techniques in the financial sector for profitable customer relationship management,INTERNATIONAL JOURNAL OF INFORMATION AND COMMUNICATION TECHNOLOGY,2010,6.0,true
+165,10.4156/jcit.vol5.issue3.11,Application of feature extraction method in customer churn prediction based on random forest and transduction,JOURNAL OF CONVERGENCE INFORMATION TECHNOLOGY,2010,9.0,true
+166,10.1504/IJIDS.2009.027761,Application of fuzzyARTMAP for churn prediction in bank credit cards,INTERNATIONAL JOURNAL OF INFORMATION AND DECISION SCIENCES,2009,12.0,true
+167,10.1504/IJSTM.2014.063567,Application of importance and satisfaction indicators for service quality improvement of customer satisfaction,"INTERNATIONAL JOURNAL OF SERVICES, TECHNOLOGY AND MANAGEMENT",2014,4.0,true
+168,,Application of system dynamics to mobile telecommunication customer churn management,"JOURNAL OF TELECOMMUNICATION, ELECTRONIC AND COMPUTER ENGINEERING",2017,,true
+169,,Applications of business intelligence and decision making for the customer behaviour analysis in telecom industry,INTERNATIONAL JOURNAL OF RECENT TECHNOLOGY AND ENGINEERING,2019,,true
+170,10.3923/itj.2010.488.493,Applying data mining techniques to WIFLY in customer relationship management,INFORMATION TECHNOLOGY JOURNAL,2010,5.0,true
+171,10.1007/s11042-020-09658-z,Applying over 100 classifiers for churn prediction in telecom companies,MULTIMEDIA TOOLS AND APPLICATIONS,2020,1.0,true
+172,10.1108/JBIM-02-2020-0110,Arab networking and relationship marketing: Is there a need for both?,JOURNAL OF BUSINESS AND INDUSTRIAL MARKETING,2020,,true
+173,10.1108/02652321011085202,Are inertia and calculative commitment distinct constructs?: An empirical study in the financial services sector,INTERNATIONAL JOURNAL OF BANK MARKETING,2010,14.0,true
+176,10.1108/17505931011051687,Attitudinal perspectives for predicting churn,JOURNAL OF RESEARCH IN INTERACTIVE MARKETING,2010,7.0,true
+177,10.1108/09604529710158256,Avis - where employees take ownership of customer service,MANAGING SERVICE QUALITY: AN INTERNATIONAL JOURNAL,1997,2.0,false
+179,10.1509/jmkg.69.1.63.55511,Balancing acquisition and retention resources to maximize customer profitability,JOURNAL OF MARKETING,2005,334.0,true
+185,,Big data analytics toward intelligent mobile service provisions of Customer Relationship Management in e-commerce,JOURNAL OF COMPUTERS (TAIWAN),2016,2.0,true
+188,10.1108/14691930510592834,Building customer capital through relationship marketing activities. The case of Taiwanese multilevel marketing companies,JOURNAL OF INTELLECTUAL CAPITAL,2005,39.0,true
+189,10.17512/pjms.2017.15.2.21,Building customer retention in on-line transportation [Budowanie relacji z klientem w transporcie on-line],POLISH JOURNAL OF MANAGEMENT STUDIES,2017,6.0,true
+192,10.4314/jfas.v9i6s.64,CHURN CLASSIFICATION MODEL FOR LOCAL TELECOMMUNICATION COMPANY BASED ON ROUGH SET THEORY,JOURNAL OF FUNDAMENTAL AND APPLIED SCIENCES,2017,4.0,true
+193,10.1504/IJNVO.2010.032912,CRBT customer churn prediction: Can data mining techniques work?,INTERNATIONAL JOURNAL OF NETWORKING AND VIRTUAL ORGANISATIONS,2010,4.0,true
+194,10.1016/j.eswa.2005.11.037,CRM at a pay-TV company: Using analytical models to reduce customer attrition by targeted marketing for subscription services,EXPERT SYSTEMS WITH APPLICATIONS,2007,111.0,true
+195,,CUSTOMER CHURN PREDICTION ON COMMERCIAL BANKS,NOVYI MIR,2021,0.0,true
+196,10.3390/en14133933,Changing energy supplier on the market with a strong position of incumbent suppliers—polish example,ENERGIES,2021,,true
+197,10.1109/MIS.2016.16,Churn Prediction in Customer Relationship Management via GMDH-Based Multiple Classifiers Ensemble,IEEE INTELLIGENT SYSTEMS,2016,19.0,true
+200,10.5539/ass.v10n13p169,Churn analytics on Indian prepaid mobile services,ASIAN SOCIAL SCIENCE,2014,4.0,true
+203,10.18576/JSAP/090310,Churn prediction for savings bank customers: A machine learning approach,JOURNAL OF STATISTICS APPLICATIONS AND PROBABILITY,2020,,true
+204,10.1016/j.compeleceng.2012.09.001,Churn prediction in telecom using Random Forest and PSO based data balancing in combination with various feature selection strategies,COMPUTERS AND ELECTRICAL ENGINEERING,2012,71.0,true
+205,10.1007/978-3-319-10774-5_8,Churn prediction in telecommunication industry using rough set approach,STUDIES IN COMPUTATIONAL INTELLIGENCE,2015,27.0,true
+209,10.35940/ijrte.B1056.0982S1019,Churners prediction based on mining the content of social network taxonomy,INTERNATIONAL JOURNAL OF RECENT TECHNOLOGY AND ENGINEERING,2019,,true
+210,,Cluster & rough set theory based approach to find the reason for customer churn,INTERNATIONAL JOURNAL OF APPLIED BUSINESS AND ECONOMIC RESEARCH,2016,1.0,true
+211,10.11591/ijece.v8i4.pp2367-2383,Clustering prediction techniques in defining and predicting customers defection: The case of e-commerce context,INTERNATIONAL JOURNAL OF ELECTRICAL AND COMPUTER ENGINEERING,2018,5.0,true
+212,10.4156/jcit.vol7.issue2.16,Combining rough set and principal component analysis for preprocessing on commercial data stream,JOURNAL OF CONVERGENCE INFORMATION TECHNOLOGY,2012,20.0,false
+213,10.14419/ijet.v7i3.2.14422,Comparative analysis of machine learning techniques to Identify churn for telecom data,INTERNATIONAL JOURNAL OF ENGINEERING AND TECHNOLOGY(UAE),2018,1.0,true
+218,,Comparing and evaluating machine learning algorithms for predicting customer churn in telecommunication industry,JOURNAL OF ADVANCED RESEARCH IN DYNAMICAL AND CONTROL SYSTEMS,2019,,false
+221,,Comparison of classification methods for customer attrition analysis,"ROUGH SETS AND CURRENT TRENDS IN COMPUTING, PROCEEDINGS",2002,0.0,false
+222,10.1108/JSIT-10-2016-0061,Comparison of supervised machine learning techniques for customer churn prediction based on analysis of customer behavior,JOURNAL OF SYSTEMS AND INFORMATION TECHNOLOGY,2017,22.0,true
+223,10.12720/jait.12.1.29-35,Comparison of two main approaches for handling imbalanced data in churn prediction problem,JOURNAL OF ADVANCES IN INFORMATION TECHNOLOGY,2021,3.0,true
+228,,Constraint mining in business intelligence: A case study of customer churn prediction,INTERNATIONAL JOURNAL OF MULTIMEDIA AND UBIQUITOUS ENGINEERING,2013,7.0,true
+229,10.1108/07363760710773111,Consumer reactance against loyalty programs,JOURNAL OF CONSUMER MARKETING,2007,80.0,true
+232,10.1108/BFJ-03-2021-0216,"Consumers’ attitudes, perceived risks and perceived benefits towards repurchase intention of food truck products",BRITISH FOOD JOURNAL,2021,,true
+233,10.1108/JBIM-09-2020-0445,Contingent conditions on the effectiveness of salesperson acquisition-retention ambidexterity: the motivation–opportunity–ability framework,JOURNAL OF BUSINESS AND INDUSTRIAL MARKETING,2021,,true
+234,10.35940/ijrte.C5670.098319,Convolutional neural network for customer’s opinion on Amazon products,INTERNATIONAL JOURNAL OF RECENT TECHNOLOGY AND ENGINEERING,2019,1.0,false
+239,10.1109/MIS.2007.7,Cost-sensitive-data preprocessing for mining customer relationship management databases,IEEE INTELLIGENT SYSTEMS,2007,7.0,true
+244,10.1109/TPDS.2021.3112562,Customer Adaptive Resource Provisioning for Long-Term Cloud Profit Maximization under Constrained Budget,IEEE TRANSACTIONS ON PARALLEL AND DISTRIBUTED SYSTEMS,2021,,true
+249,10.1002/(SICI)1520-6297(199705/06)13:3<335::AID-AGR7>3.0.CO;2-1,Customer Lifetime Value: An application in the rural petroleum market,AGRIBUSINESS,1997,20.0,false
+252,,Customer Segmentation Using RFM Analysis: Realizing Through Python Implementation,PACIFIC BUSINESS REVIEW INTERNATIONAL,2021,0.0,true
+257,10.1016/j.ejor.2003.12.010,Customer base analysis: Partial defection of behaviourally loyal clients in a non-contractual FMCG retail setting,EUROPEAN JOURNAL OF OPERATIONAL RESEARCH,2005,215.0,true
+258,10.1166/jctn.2018.7540,Customer churn Prediction in the mobile telecommunication industry using decision tree classification algorithm,JOURNAL OF COMPUTATIONAL AND THEORETICAL NANOSCIENCE,2018,1.0,false
+259,,Customer churn analysis through Artificial Neural Networks in Turkish telecommunications market,INTERNATIONAL JOURNAL OF ECONOMIC PERSPECTIVES,2013,1.0,true
+260,10.3233/978-1-60750-633-1-77,Customer churn prediction - A case study in retail banking,FRONTIERS IN ARTIFICIAL INTELLIGENCE AND APPLICATIONS,2010,3.0,true
+261,10.4156/jdcta.vol5.issue10.45,Customer churn prediction based on cluster stratified sampling logistic regression,INTERNATIONAL JOURNAL OF DIGITAL CONTENT TECHNOLOGY AND ITS APPLICATIONS,2011,2.0,false
+263,,Customer churn prediction by hybrid model,"ADVANCED DATA MINING AND APPLICATIONS, PROCEEDINGS",2006,4.0,true
+270,10.15649/2346075X.999,Customer churn prediction in telecommunication industry using data mining methods,REVISTA INNOVACIENCIA,2020,0.0,true
+278,10.1007/s00607-021-00908-y,Customer churn prediction system: a machine learning approach,COMPUTING,2021,2.0,true
+281,,Customer churn prediction using improved one-class support vector machine,"ADVANCED DATA MINING AND APPLICATIONS, PROCEEDINGS",2005,46.0,true
+282,10.1166/jctn.2018.7479,Customer churn prediction using stochastic gradient boosting technique,JOURNAL OF COMPUTATIONAL AND THEORETICAL NANOSCIENCE,2018,1.0,false
+284,10.31926/but.mif.2020.13.62.1.26,Customer churn predictive modeling by classification methods,"BULLETIN OF THE TRANSILVANIA UNIVERSITY OF BRASOV, SERIES III: MATHEMATICS, INFORMATICS, PHYSICS",2020,,true
+285,,Customer churns prediction in telecom using adaptive logitboost learning approach,INTERNATIONAL JOURNAL OF SCIENTIFIC AND TECHNOLOGY RESEARCH,2020,,true
+286,10.14419/ijet.v7i2.32.13520,Customer data clustering using density based algorithm,INTERNATIONAL JOURNAL OF ENGINEERING AND TECHNOLOGY(UAE),2018,4.0,true
+287,10.1108/JSTP-04-2014-0080,Customer defection in retail banking: Attitudinal and behavioural consequences of failed service quality,JOURNAL OF SERVICE THEORY AND PRACTICE,2015,17.0,true
+288,10.1108/09544780510615933,Customer defections analysis: An examination of online bookstores,TQM MAGAZINE,2005,10.0,true
+293,10.18421/IJQR12.04-05,Customer orientation of employees in travel agencies as a predisposition of service quality: Test of cose consequences model,INTERNATIONAL JOURNAL FOR QUALITY RESEARCH,2018,3.0,true
+294,,Customer orientation of service employees: An empirical study of international student recruitment business in Thailand,OXIDATION COMMUNICATIONS,2020,1.0,true
+295,10.21511/ppm.19(2).2021.11,Customer performance and non-financial organizational performance of the Nepalese cellular telecommunications industry,PROBLEMS AND PERSPECTIVES IN MANAGEMENT,2021,,true
+296,10.17010/ijom/2013/v43/i10/38359,Customer price sensitivity as a basis for moderation in satisfaction among mobile customers,INDIAN JOURNAL OF MARKETING,2013,3.0,false
+297,,Customer relationship management constructs under social networks towards customers' retention,AUSTRALIAN JOURNAL OF BASIC AND APPLIED SCIENCES,2012,6.0,true
+298,10.1108/WJEMSD-06-2017-0035,Customer retention and the mediating role of perceived value in retail industry,WORLD JOURNAL OF ENTREPRENEURSHIP MANAGEMENT AND SUSTAINABLE DEVELOPMENT,2018,11.0,true
+299,,Customer retention as a result of behavioural intention: Relationship between customer orientation of service employee and service quality,PERTANIKA JOURNAL OF SOCIAL SCIENCES AND HUMANITIES,2018,1.0,true
+300,,Customer retention in a competitive power market: Analysis of a 'double-bounded plus follow-ups' questionnaire,ENERGY JOURNAL,1998,26.0,false
+301,10.1080/09669582.2015.1044535,Customer retention in the eco-friendly hotel sector: examining the diverse processes of post-purchase decision-making,JOURNAL OF SUSTAINABLE TOURISM,2015,15.0,true
+302,10.1016/j.tourman.2014.06.003,"Customer retention in the medical tourism industry: Impact of quality, satisfaction, trust, and price reasonableness",TOURISM MANAGEMENT,2015,247.0,true
+303,10.1504/IJMC.2019.096518,Customer retention to mobile telecommunication service providers: the roles of perceived justice and customer loyalty program,INTERNATIONAL JOURNAL OF MOBILE COMMUNICATIONS,2019,10.0,true
+310,10.1108/08858620610643157,Customer value and switching costs in business services: Developing exit barriers through strategic value management,JOURNAL OF BUSINESS AND INDUSTRIAL MARKETING,2006,74.0,true
+311,10.1108/00251740510589733,Customer-based corporate valuation: Integrating the concepts of customer equity and shareholder value,MANAGEMENT DECISION,2005,38.0,true
+312,10.1016/j.indmarman.2016.08.003,Customers churn prediction and marketing retention strategies. An application of support vector machines based on the AUC parameter-selection technique in B2B e-commerce industry,INDUSTRIAL MARKETING MANAGEMENT,2017,37.0,true
+313,10.14569/ijacsa.2019.0100918,Customers churn prediction using Artificial Neural Networks (ANN) in telecom industry,INTERNATIONAL JOURNAL OF ADVANCED COMPUTER SCIENCE AND APPLICATIONS,2019,7.0,true
+314,,Customers churn prediction with rfm model and building a recommendation system using semi-supervised learning in retail sector,INTERNATIONAL JOURNAL OF RECENT TECHNOLOGY AND ENGINEERING,2019,1.0,true
+315,,DEPSO model for efficient clustering using drifting concepts,INTERNATIONAL JOURNAL OF SCIENTIFIC AND TECHNOLOGY RESEARCH,2020,,true
+316,10.1016/j.knosys.2009.02.005,Data clustering and fuzzy neural network for sales forecasting: A case study in printed circuit board industry,KNOWLEDGE-BASED SYSTEMS,2009,89.0,true
+317,,Data mining and causal modeling of customer behaviors,TELECOMMUNICATION SYSTEMS,2002,7.0,true
+318,10.1007/s12652-020-02711-7,Data mining and machine learning in retail business: developing efficiencies for better customer retention,JOURNAL OF AMBIENT INTELLIGENCE AND HUMANIZED COMPUTING,2021,,true
+319,10.2174/1874479611003010028,Data mining techniques in customer churn prediction,RECENT PATENTS ON COMPUTER SCIENCE,2010,8.0,true
+320,10.1504/IJECRM.2008.021103,Data mining tools: a CRM perspective,INTERNATIONAL JOURNAL OF ELECTRONIC CUSTOMER RELATIONSHIP MANAGEMENT,2008,11.0,true
+329,10.5373/JARDCS/V11SP11/20192924,Detection of online consumer satisfaction through data mining technique,JOURNAL OF ADVANCED RESEARCH IN DYNAMICAL AND CONTROL SYSTEMS,2019,,false
+330,10.7819/rbgn.v21i2.3972,Determinants of Customer Inertia - An Investigation of Mobile Phone Services,RBGN-REVISTA BRASILEIRA DE GESTAO DE NEGOCIOS,2019,0.0,true
+331,10.1016/j.sjme.2017.07.002,Determinants of customer retention in virtual environments. The role of perceived risk in a tourism services context [Determinantes de la retención de clientes en los entornos virtuales. El rol del riesgo percibido en el contexto de los servicios turísticos],SPANISH JOURNAL OF MARKETING - ESIC,2017,10.0,true
+332,10.1057/jt.2009.19,Deterministic and stochastic Customer Lifetime Value models. Evaluating the impact of ignored heterogeneity in non-contractual contexts,"JOURNAL OF TARGETING, MEASUREMENT AND ANALYSIS FOR MARKETING",2009,7.0,true
+335,10.1108/09604520710720647,Developing customer loyalty from e-tail store image attributes,MANAGING SERVICE QUALITY: AN INTERNATIONAL JOURNAL,2007,62.0,true
+336,10.1504/IJIL.2012.046068,Developing the innovative research model of internet banking customers' loyalty,INTERNATIONAL JOURNAL OF INNOVATION AND LEARNING,2012,1.0,true
+339,10.1080/0965254X.2019.1569110,Development of an empirical framework of customer loyalty in the mobile telecommunications sector,JOURNAL OF STRATEGIC MARKETING,2020,4.0,true
+346,10.1108/JM2-01-2021-0032,Distributed model for customer churn prediction using convolutional neural network,JOURNAL OF MODELLING IN MANAGEMENT,2021,,true
+347,,Do customers' satisfaction and loyalty influence to willingness to pay for pioneer label?,INTERNATIONAL JOURNAL OF ECONOMIC RESEARCH,2016,,true
+348,10.1504/IJECRM.2019.098980,Do electronic loyalty programs still drive customer choice and repeat purchase behaviour?,INTERNATIONAL JOURNAL OF ELECTRONIC CUSTOMER RELATIONSHIP MANAGEMENT,2019,19.0,true
+349,10.1080/02642060801988910,Does online relationship marketing enhance customer retention and cross-buying?,SERVICE INDUSTRIES JOURNAL,2008,87.0,true
+350,10.3846/16111699.2013.860614,Drivers of customer satisfaction and loyalty in service industries,JOURNAL OF BUSINESS ECONOMICS AND MANAGEMENT,2016,12.0,true
+357,,EXPLANATORY VARIABLE SELECTION WITH BALANCED CLUSTERING IN CUSTOMER CHURN PREDICTION,AD ALTA-JOURNAL OF INTERDISCIPLINARY RESEARCH,2019,0.0,true
+362,,Effectual predicting telecom customer churn using deep neural network,INTERNATIONAL JOURNAL OF ENGINEERING AND ADVANCED TECHNOLOGY,2019,3.0,true
+363,10.1080/19388160.2013.784168,Empirical Validation and Applicability of the BG/NBD Model in the Exhibition Industry: Example of Clock and Watch Exhibitors at the Canton Fair,JOURNAL OF CHINA TOURISM RESEARCH,2013,,true
+368,,End-User Access to Multiple Sources - Incorporating knowledge discovery into knowledge management,LECTURE NOTES IN COMPUTER SCIENCE (INCLUDING SUBSERIES LECTURE NOTES IN ARTIFICIAL INTELLIGENCE AND LECTURE NOTES IN BIOINFORMATICS),2003,1.0,true
+369,,End-user access to multiple sources - Incorporating knowledge discovery into knowledge management,PRACTICAL ASPECTS OF KNOWLEDGE MANAGEMENT,2002,0.0,false
+370,10.4018/JITR.2021040109,Enhanced Churn Prediction Using Stacked Heuristic Incorporated Ensemble Model,JOURNAL OF INFORMATION TECHNOLOGY RESEARCH,2021,0.0,false
+371,10.1080/23311975.2020.1738200,Enhancing customer retention using customer relationship management approach in car loan bussiness,COGENT BUSINESS AND MANAGEMENT,2020,7.0,true
+374,,Enhancing the performance of the classifiers for customer churn analysis in telecommunication data using EMOTE,INTERNATIONAL JOURNAL OF CONTROL THEORY AND APPLICATIONS,2016,,true
+375,,Ensemble selection and optimization based on soft set theory for customer churn classification,JOURNAL OF THEORETICAL AND APPLIED INFORMATION TECHNOLOGY,2016,1.0,true
+376,10.12693/APhysPolA.129.971,Entropy Based Trees to Support Decision Making for Customer Churn Management,ACTA PHYSICA POLONICA A,2016,12.0,true
+377,10.1080/07421222.2019.1705509,Estimating Network Effects in Two-Sided Markets,JOURNAL OF MANAGEMENT INFORMATION SYSTEMS,2020,8.0,true
+380,10.1016/j.dss.2011.01.002,Estimating the effect of word of mouth on churn and cross-buying in the mobile phone market with Markov logic networks,DECISION SUPPORT SYSTEMS,2011,43.0,true
+381,10.1504/IJBIS.2014.063766,Estimation of customer retention for Indian mobile telecommunication sector,INTERNATIONAL JOURNAL OF BUSINESS INFORMATION SYSTEMS,2014,5.0,true
+382,10.4156/jcit.vol6.issue11.22,Evaluating Churn model in CRM: A case study in Telecom,JOURNAL OF CONVERGENCE INFORMATION TECHNOLOGY,2011,4.0,false
+383,10.1007/s11002-013-9233-6,"Experience, socialization and customer retention: Lessons from the dance floor",MARKETING LETTERS,2013,8.0,true
+384,10.1386/tmsd.16.3.249_1,Explaining the impact of a customer-oriented strategy on the small and mediumsized enterprises’ (SMEs) global performance: Lessons from the balanced scorecard and the custor scale model,INTERNATIONAL JOURNAL OF TECHNOLOGY MANAGEMENT AND SUSTAINABLE DEVELOPMENT,2017,,false
+385,10.35940/ijrte.A9170.078219,Exploring hybrid and ensemble models for customer churn prediction in telecom sector,INTERNATIONAL JOURNAL OF RECENT TECHNOLOGY AND ENGINEERING,2019,1.0,true
+392,10.17535/crorr.2020.0020,Extended RFM logit model for churn prediction in the mobile gaming market,CROATIAN OPERATIONAL RESEARCH REVIEW,2020,0.0,true
+393,10.1108/17506181211265086,Extensions on the conceptualization of customer perceived value: Insights from the airline industry,"INTERNATIONAL JOURNAL OF CULTURE, TOURISM, AND HOSPITALITY RESEARCH",2012,16.0,true
+394,10.1007/s40171-013-0035-8,Factors affecting customer loyalty in cloud computing: A customer defection-centric view to develop a void-in-customer loyalty amplification model,GLOBAL JOURNAL OF FLEXIBLE SYSTEMS MANAGEMENT,2013,23.0,true
+395,10.1590/S1807-76922013000300002,Factors affecting mobile users' switching intentions: A comparative study between the Brazilian and German markets,BAR - BRAZILIAN ADMINISTRATION REVIEW,2013,14.0,true
+396,10.18549/PharmPract.2017.03.999,Factors affecting pharmacy engagement and pharmacy customer devotion in community pharmacy: A structural equation modeling approach,PHARMACY PRACTICE,2017,6.0,true
+397,10.1080/14783363.2016.1219654,Factors influencing consumer loyalty towards 3G mobile data service providers: evidence from Ghana,TOTAL QUALITY MANAGEMENT AND BUSINESS EXCELLENCE,2018,21.0,true
+400,,Feature selections and classification model for customer churn,JOURNAL OF THEORETICAL AND APPLIED INFORMATION TECHNOLOGY,2015,4.0,true
+405,10.1108/08858620810913362,From customer value to repurchase intentions and recommendations,JOURNAL OF BUSINESS AND INDUSTRIAL MARKETING,2008,72.0,true
+406,10.4018/jebr.2013070103,Functional modelling and analysis of IDM e-tailer platforms,INTERNATIONAL JOURNAL OF E-BUSINESS RESEARCH,2013,3.0,true
+407,10.1016/j.asoc.2017.05.028,Fuzzy formal concept analysis based opinion mining for CRM in financial services,APPLIED SOFT COMPUTING JOURNAL,2017,33.0,true
+408,10.1007/s42452-021-04576-7,Fuzzy particle swarm optimization (FPSO) based feature selection and hybrid kernel distance based possibilistic fuzzy local information C-means (HKD-PFLICM) clustering for churn prediction in telecom industry,SN APPLIED SCIENCES,2021,,true
+415,10.1057/s41270-021-00134-7,"Health insurance policy renewal: an exploration of reputation, performance, and affect to understand customer inertia",JOURNAL OF MARKETING ANALYTICS,2021,,false
+416,10.1155/2013/543940,Hierarchical neural regression models for customer churn prediction,JOURNAL OF ENGINEERING (UNITED KINGDOM),2013,6.0,true
+419,10.1080/10495142.2011.548759,How Do We Keep Them Coming?: Examining Museum Experiences Using a Services Marketing Paradigm,JOURNAL OF NONPROFIT AND PUBLIC SECTOR MARKETING,2011,33.0,true
+420,10.4018/IJBIR.2020010104,How business intelligence can help you to better understand your customers,INTERNATIONAL JOURNAL OF BUSINESS INTELLIGENCE RESEARCH,2020,,true
+423,10.1080/0965254X.2017.1384039,How do alternative strategic orientations influence social media performance?,JOURNAL OF STRATEGIC MARKETING,2019,3.0,true
+424,10.1108/08876040610691301,How do corporate reputation and customer satisfaction impact customer defection? A study of private energy customers in Germany,JOURNAL OF SERVICES MARKETING,2006,97.0,true
+427,10.17485/ijst/2015/v8i25/80453,How does personality link to customer retention? A sequential mediating model of self-efficacy and relational investment,INDIAN JOURNAL OF SCIENCE AND TECHNOLOGY,2015,1.0,true
+428,10.31838/srp.2020.4.19,How quality of services offered by community pharmacy retain their customers? The mediating role of sales promotional tools. A cross-sectional study of the pharmaceutical sector of Thailand,SYSTEMATIC REVIEWS IN PHARMACY,2020,,true
+429,10.1002/dir.20074,How to project customer retention,JOURNAL OF INTERACTIVE MARKETING,2007,40.0,true
+435,10.1002/cpe.6627,Hybrid approach using machine learning algorithms for customers' churn prediction in the telecommunications industry,CONCURRENCY AND COMPUTATION: PRACTICE AND EXPERIENCE,2021,,false
+436,10.1108/K-04-2020-0214,Hybrid ensemble learning approaches to customer churn prediction,KYBERNETES,2021,,true
+438,10.1166/jctn.2019.8304,Hybrid particle swarm optimization-extreme learning machine algorithm for customer churn prediction,JOURNAL OF COMPUTATIONAL AND THEORETICAL NANOSCIENCE,2019,,true
+439,,Hyperparameters tuning and model comparison for telecommunication customer churn predictive models,INTERNATIONAL JOURNAL OF PHARMACEUTICAL RESEARCH,2019,,true
+442,,Identifying attrition causing products using RFM analysis,JOURNAL OF ADVANCED RESEARCH IN DYNAMICAL AND CONTROL SYSTEMS,2018,1.0,false
+443,10.23940/ijpe.19.08.p17.21732181,Imbalanced data optimization combining K-means and SMOTE,INTERNATIONAL JOURNAL OF PERFORMABILITY ENGINEERING,2019,,true
+446,10.5901/mjss.2014.v5n16p175,"Impact of e-CRM implementation on customer loyalty, customer retention and customer profitability for hoteliers along the Vaal Meander of South Africa",MEDITERRANEAN JOURNAL OF SOCIAL SCIENCES,2014,7.0,true
+457,,Improving accuracy and performance of customer churn prediction using feature reduction algorithms,"JOURNAL OF TELECOMMUNICATION, ELECTRONIC AND COMPUTER ENGINEERING",2017,2.0,true
+460,10.1108/EJM-03-2012-0180,Improving customer retention management through cost-sensitive learning,EUROPEAN JOURNAL OF MARKETING,2014,7.0,true
+461,10.1002/dir.20064,Improving the diagnosis and prediction of customer churn: A heterogeneous hazard modeling approach,JOURNAL OF INTERACTIVE MARKETING,2006,32.0,true
+462,10.4108/eai.13-7-2018.164854,Improvised_XgBoost Machine learning Algorithm for Customer Churn Prediction,EAI ENDORSED TRANSACTIONS ON ENERGY WEB,2020,,true
+469,10.3727/152599518X15403853721295,Influencing factors on spectators' revisit intention in minor league baseball (milb): Spectators' perceptions of complaint management practices,EVENT MANAGEMENT,2019,,true
+471,10.2478/cait-2012-0004,Insurance dynamics - A data mining approach for customer retention in health care insurance industry,CYBERNETICS AND INFORMATION TECHNOLOGIES,2012,3.0,true
+476,10.1007/s11424-015-3268-0,Integrating OWA and data mining for analyzing customers churn in E-commerce,JOURNAL OF SYSTEMS SCIENCE AND COMPLEXITY,2015,8.0,true
+485,10.1108/08876041211245281,Interactions and consequences of inertia and switching costs,JOURNAL OF SERVICES MARKETING,2012,39.0,true
+488,10.1108/10662241211214566,Investigating member commitment to virtual communities using an integrated perspective,INTERNET RESEARCH,2012,30.0,true
+489,10.4102/jtscm.v11i0.303,Investigating stock-outs in Johannesburg's warehouse retail liquor sector,JOURNAL OF TRANSPORT AND SUPPLY CHAIN MANAGEMENT,2017,4.0,true
+490,10.1108/APJML-10-2017-0270,Investigating the impact of ECRM success factors on business performance: Jordanian commercial banks,ASIA PACIFIC JOURNAL OF MARKETING AND LOGISTICS,2019,16.0,true
+500,,Kernel-based principal components analysis on large telecommunication data,CONFERENCES IN RESEARCH AND PRACTICE IN INFORMATION TECHNOLOGY SERIES,2009,1.0,true
+503,10.11989/JEST.1674-862X.602041,Key-attributes-based ensemble classifier for customer churn prediction,JOURNAL OF ELECTRONIC SCIENCE AND TECHNOLOGY,2018,1.0,true
+504,10.1080/01449290500168087,LTV model in consultant sector. Case study: mental health clinic,BEHAVIOUR & INFORMATION TECHNOLOGY,2006,2.0,true
+507,10.1057/s41270-021-00126-7,Learning about the customer for improving customer retention proposal of an analytical framework,JOURNAL OF MARKETING ANALYTICS,2021,,false
+512,10.1108/17506121111121587,Lifetime value model in the medical sector: A case study of a restoration and beauty clinic,INTERNATIONAL JOURNAL OF PHARMACEUTICAL AND HEALTHCARE MARKETING,2011,2.0,true
+517,10.1016/j.jbusres.2021.08.036,Machine learning for marketing on the KNIME Hub: The development of a live repository for marketing applications,JOURNAL OF BUSINESS RESEARCH,2021,,true
+518,10.30534/ijeter/2020/17852020,Machine learning-structural equation modeling algorithm: The moderating role of loyalty on customer retention towards online shopping,INTERNATIONAL JOURNAL OF EMERGING TRENDS IN ENGINEERING RESEARCH,2020,5.0,true
+525,10.1108/ICS-12-2013-0088,Managing perceived risk for customer retention in e-commerce The role of switching costs,INFORMATION AND COMPUTER SECURITY,2015,4.0,true
+526,10.1287/mksc.1050.0139,Marketing models of service and relationships,MARKETING SCIENCE,2006,259.0,true
+531,10.1108/JSTP-11-2018-0250,Mediation effects of service features on rapport–dependency link in emerging market,JOURNAL OF SERVICE THEORY AND PRACTICE,2019,1.0,true
+532,10.1142/S0219720010004483,Mining disease state converters for medical intervention of diseases,JOURNAL OF BIOINFORMATICS AND COMPUTATIONAL BIOLOGY,2010,3.0,true
+533,10.1007/978-3-642-12035-0_38,Mining rare events data by sampling and boosting: A case study,COMMUNICATIONS IN COMPUTER AND INFORMATION SCIENCE,2010,5.0,true
+534,,Mining the telecom marketing information to optimizing the customer retention strategies,"ICIC EXPRESS LETTERS, PART B: APPLICATIONS",2011,1.0,false
+537,,Model selection strategy for customer attrition risk prediction in retail banking,CONFERENCES IN RESEARCH AND PRACTICE IN INFORMATION TECHNOLOGY SERIES,2010,5.0,true
+538,10.14257/ijmue.2014.9.9.30,Modeling and Application Research on Customer Churn Warning System Based in Big Data Era,INTERNATIONAL JOURNAL OF MULTIMEDIA AND UBIQUITOUS ENGINEERING,2014,2.0,false
+539,10.3390/a14020047,Modeling and optimization in resource sharing systems: Application to bike-sharing with unequal demands,ALGORITHMS,2021,,true
+540,10.1080/0965254X.2010.529158,Modeling customer churn in a non-contractual setting: The case of telecommunications service providers,JOURNAL OF STRATEGIC MARKETING,2010,20.0,true
+541,10.1287/mksc.1110.0665,Modeling customer lifetimes with multiple causes of churn,MARKETING SCIENCE,2011,25.0,true
+542,10.1002/sdr.4260070202,Modeling growth strategy in a biotechnology startup firm,SYSTEM DYNAMICS REVIEW,1991,32.0,false
+543,10.1007/s41870-021-00699-7,Modeling mobile apps user behavior using Bayesian networks,INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY (SINGAPORE),2021,,true
+546,10.1108/08876040610665643,Modeling store loyalty: Perceived value in market orientation practice,JOURNAL OF SERVICES MARKETING,2006,83.0,true
+548,10.3390/electronics10182202,Modeling the level of user frustration for the impaired telemeeting service using user frustration susceptibility index (UFSI),ELECTRONICS (SWITZERLAND),2021,,true
+550,10.1109/JIOT.2021.3107728,Modelling and Alleviating Low-Battery Anxiety for Mobile Users in Video Streaming Services,IEEE INTERNET OF THINGS JOURNAL,2021,,true
+551,10.1016/j.jretconser.2016.01.001,"Modelling and Investigating the relationship of after sales service quality with customer satisfaction, retention and loyalty - A case study of home appliances business",JOURNAL OF RETAILING AND CONSUMER SERVICES,2016,72.0,true
+552,10.1080/03461238.2011.636502,Modelling and predicting customer churn from an insurance company,SCANDINAVIAN ACTUARIAL JOURNAL,2014,22.0,true
+553,10.1080/09593960210139634,Modelling of customer retention in multi-format retailing,"INTERNATIONAL REVIEW OF RETAIL, DISTRIBUTION AND CONSUMER RESEARCH",2002,8.0,true
+554,10.1016/j.tourman.2009.06.005,"Modelling perceived quality, visitor satisfaction and behavioural intentions at the destination level",TOURISM MANAGEMENT,2010,354.0,true
+555,10.1504/IJGE.2019.104512,"Modelling the purchase intention of millennial and Generation X consumers, towards refurbished mobile phones in India",INTERNATIONAL JOURNAL OF GREEN ECONOMICS,2019,1.0,true
+556,10.14254/2071-8330.2017/10-1/1,"Moderating and mediating effects of switching costs on the relationship between service value, customer satisfaction and customer loyalty: Investigation of retail banking in Vietnam",JOURNAL OF INTERNATIONAL STUDIES,2017,14.0,true
+557,10.1108/IJRDM-03-2012-0034,Moderating effects of online shopping experience on customer satisfaction and repurchase intentions,INTERNATIONAL JOURNAL OF RETAIL AND DISTRIBUTION MANAGEMENT,2014,103.0,true
+558,10.26555/ijain.v5i1.255,Modified balanced random forest for improving imbalanced data prediction,INTERNATIONAL JOURNAL OF ADVANCES IN INTELLIGENT INFORMATICS,2019,1.0,true
+559,10.1016/j.eswa.2010.07.091,Monitoring and backtesting churn models,EXPERT SYSTEMS WITH APPLICATIONS,2011,9.0,true
+566,10.1155/2015/473283,Negative correlation learning for customer churn prediction: A comparison study,SCIENTIFIC WORLD JOURNAL,2015,10.0,true
+574,10.1504/IJCSE.2020.109400,On the build and application of bank customer churn warning model,INTERNATIONAL JOURNAL OF COMPUTATIONAL SCIENCE AND ENGINEERING,2020,,true
+577,10.1108/JFMM-08-2016-0071,Online customer relationship marketing tactics through social media and perceived customer retention orientation of the green retailer,JOURNAL OF FASHION MARKETING AND MANAGEMENT,2017,17.0,true
+578,10.1108/IJIS-10-2020-0184,Online food delivery portals during COVID-19 times: an analysis of changing consumer behavior and expectations,INTERNATIONAL JOURNAL OF INNOVATION SCIENCE,2021,6.0,true
+579,10.4018/JECO.2020100101,Online shopping characteristics and their influence on female buying behavior: An extension of the theory of planned behavior,JOURNAL OF ELECTRONIC COMMERCE IN ORGANIZATIONS,2020,,true
+580,10.14419/ijet.v7i1.1.8907,Optimal customer relationship management in telecalling industry by using data mining and business intelligence,INTERNATIONAL JOURNAL OF ENGINEERING AND TECHNOLOGY(UAE),2017,,true
+581,10.1287/mksc.21.2.119.147,Optimal pricing of new subscription services: Analysis of a market experiment,MARKETING SCIENCE,2002,95.0,true
+582,10.2174/1872212113666190211130117,Optimized deep neural network based predictive model for customer attrition analysis in the banking sector,RECENT PATENTS ON ENGINEERING,2020,1.0,false
+584,10.7906/indecs.14.2.1,PREDICTING CUSTOMER CHURN IN BANKING INDUSTRY USING NEURAL NETWORKS,INTERDISCIPLINARY DESCRIPTION OF COMPLEX SYSTEMS,2016,9.0,true
+588,,Particle swarm optimization with kernel support vector machine for churn prediction in telecommunication industry,INTERNATIONAL JOURNAL OF SCIENTIFIC AND TECHNOLOGY RESEARCH,2020,,true
+589,10.1080/15332667.2015.1041353,"Perceived Value, Reputation, Trust, and Switching Costs as Determinants of Customer Retention",JOURNAL OF RELATIONSHIP MARKETING,2015,13.0,true
+590,10.22146/gamaijb.30136,"Perceived fairness, emotions, and intention of fast food chain restaurants customers in Indonesia",GADJAH MADA INTERNATIONAL JOURNAL OF BUSINESS,2018,3.0,true
+591,10.1016/j.ijhm.2020.102768,Perceived hygiene attributes in the hotel industry: customer retention amid the COVID-19 crisis,INTERNATIONAL JOURNAL OF HOSPITALITY MANAGEMENT,2021,3.0,true
+592,10.14419/ijet.v7i2.15.11196,Performance comparison of neural network training algorithms for modeling customer churn prediction,INTERNATIONAL JOURNAL OF ENGINEERING AND TECHNOLOGY(UAE),2018,,true
+599,10.1109/MIS.2015.19,Predicting Behavior,IEEE INTELLIGENT SYSTEMS,2015,17.0,true
+602,10.1504/IJDATS.2008.02002,Predicting credit card customer churn in banks using data mining,INTERNATIONAL JOURNAL OF DATA ANALYSIS TECHNIQUES AND STRATEGIES,2008,81.0,true
+609,,Predicting customer churn in telecom industry using multilayer preceptron neural networks: Modeling and analysis,LIFE SCIENCE JOURNAL,2014,27.0,true
+612,,Predicting customer churn using targeted proactive retention,INTERNATIONAL JOURNAL OF ENGINEERING AND TECHNOLOGY(UAE),2018,2.0,true
+617,10.4018/IJISSS.2018100104,Predicting customers' churn using data mining technique and its effect on the development of marketing applications in value-added services in telecom industry,INTERNATIONAL JOURNAL OF INFORMATION SYSTEMS IN THE SERVICE SECTOR,2018,3.0,true
+623,10.14569/ijacsa.2018.091196,Predicting potential banking customer churn using Apache Spark ML and MLlib packages: A comparative study,INTERNATIONAL JOURNAL OF ADVANCED COMPUTER SCIENCE AND APPLICATIONS,2018,10.0,true
+624,,Predicting telecom customer churn: An example of implementing in python,"JOURNAL OF LEGAL, ETHICAL AND REGULATORY ISSUES",2021,,true
+627,10.1007/s13278-021-00805-4,Predicting the number of customer transactions using stacked LSTM recurrent neural networks,SOCIAL NETWORK ANALYSIS AND MINING,2021,,false
+632,10.1504/IJMTM.2017.088448,Prediction model for telecom postpaid customer churn using Six-Sigma methodology,INTERNATIONAL JOURNAL OF MANUFACTURING TECHNOLOGY AND MANAGEMENT,2017,1.0,true
+636,10.35940/ijeat.F1207.0886S219,Prediction of customer churn in telecom sector using clustering technique,INTERNATIONAL JOURNAL OF ENGINEERING AND ADVANCED TECHNOLOGY,2019,,true
+637,,Prediction of the effect of premium changes on companies insurance customer rates using neural networks,WSEAS TRANSACTIONS ON INFORMATION SCIENCE AND APPLICATIONS,2006,2.0,false
+638,,Prediction on customer churn in the telecommunications sector using discretization and Naïve Bayes classifier,INTERNATIONAL JOURNAL OF ADVANCES IN SOFT COMPUTING AND ITS APPLICATIONS,2017,5.0,false
+639,,Predictive modeling for telco customer churn using rough set theory,ARPN JOURNAL OF ENGINEERING AND APPLIED SCIENCES,2016,,true
+640,10.1108/17515631111166889,Predictors and outcomes of relationship quality: A guide for customer-oriented strategies,BUSINESS STRATEGY SERIES,2011,11.0,true
+641,10.1080/10548408.2019.1583627,Product performance and its role in airline image generation and customer retention processes: gender difference,JOURNAL OF TRAVEL AND TOURISM MARKETING,2019,13.0,true
+655,10.1016/j.rauspm.2017.06.004,Proposal and validation of a theoretical model of customer retention determinants in a service environment,RAUSP MANAGEMENT JOURNAL,2018,2.0,true
+656,10.1007/978-3-319-18422-7_29,Prudent based approach for customer churn prediction,COMMUNICATIONS IN COMPUTER AND INFORMATION SCIENCE,2015,11.0,true
+657,10.32604/cmc.2022.019760,QoS Based Cloud Security Evaluation Using Neuro Fuzzy Model,CMC-COMPUTERS MATERIALS & CONTINUA,2022,0.0,false
+658,10.32604/cmc.2022.019760,QoS based cloud security evaluation using neuro fuzzy model,"COMPUTERS, MATERIALS AND CONTINUA",2021,,false
+659,10.1080/15732479.2020.1777569,Quantifying post-disaster business recovery through Bayesian methods,STRUCTURE AND INFRASTRUCTURE ENGINEERING,2021,6.0,true
+664,10.1109/TG.2021.3067114,RFM-LIR feature framework for churn prediction in the mobile games market,IEEE TRANSACTIONS ON GAMES,2021,,true
+665,,Radical change of customers' prepaid churn behavior,INTERNATIONAL JOURNAL OF APPLIED BUSINESS AND ECONOMIC RESEARCH,2016,,false
+668,10.1109/MC.2006.176,Recommendation technology: Will it boost e-commerce?,COMPUTER,2006,45.0,true
+671,10.1016/j.eswa.2015.05.011,Regaining drifting mobile communication customers: Predicting the odds of success of winback efforts with competing risks regression,EXPERT SYSTEMS WITH APPLICATIONS,2015,8.0,true
+672,10.1016/j.dib.2021.107054,"Regular sports services: Dataset of demographic, frequency and service level agreement",DATA IN BRIEF,2021,0.0,true
+673,10.1016/j.engappai.2019.01.010,Reinforcement learning for pricing strategy optimization in the insurance industry,ENGINEERING APPLICATIONS OF ARTIFICIAL INTELLIGENCE,2019,10.0,true
+674,10.1080/08974438.2015.1036483,"Relational, Functional Benefits and Customer Value in Large Retailing: A Cross-Format Comparative Analysis",JOURNAL OF INTERNATIONAL FOOD AND AGRIBUSINESS MARKETING,2016,1.0,true
+675,,Relationship marketing replicates small-world experiment,JOURNAL OF BUSINESS AND RETAIL MANAGEMENT RESEARCH,2014,,true
+676,10.1016/j.jbusres.2017.06.008,Renew or cancel? Drivers of customer renewal decisions for IT-based service contracts,JOURNAL OF BUSINESS RESEARCH,2017,6.0,true
+677,10.1111/exsy.12792,Response surface methodology to tune artificial neural network hyper-parameters,EXPERT SYSTEMS,2021,,true
+678,,Retail service convenience in hypermarkets of India and Indonesia,INTERNATIONAL JOURNAL OF APPLIED BUSINESS AND ECONOMIC RESEARCH,2016,,false
+681,,Retaining customers using clustering and association rules in insurance industry: A case study,INTERNATIONAL JOURNAL OF MANAGEMENT AND BUSINESS RESEARCH,2015,1.0,true
+684,10.35940/ijeat.A1932.109119,Retention rate of customers in banks using neural networks,INTERNATIONAL JOURNAL OF ENGINEERING AND ADVANCED TECHNOLOGY,2019,,true
+689,10.1080/15332667.2016.1242397,Role of Customer Retention Equity in Creating and Developing Brand Value,JOURNAL OF RELATIONSHIP MARKETING,2017,3.0,true
+690,10.1108/JHTI-03-2019-0044,Role of coffeehouse brand experiences (sensory/affective/intellectual/behavioral) in forming patrons’ repurchase intention: Impact of switching costs,JOURNAL OF HOSPITALITY AND TOURISM INSIGHTS,2019,6.0,true
+691,,Role of corporate social responsibility in managing relationship quality and loyalty: An empirical study among Vietnamese young consumers in retail context,INTERNATIONAL JOURNAL OF APPLIED BUSINESS AND ECONOMIC RESEARCH,2017,2.0,false
+692,10.1108/APJML-09-2012-0092,Roles of customer involvement in rapport and satisfaction,ASIA PACIFIC JOURNAL OF MARKETING AND LOGISTICS,2013,12.0,true
+694,10.1177/0020720919891066,SVM and TOPSIS analysis of demand forecast management model based on discretion correction factor,INTERNATIONAL JOURNAL OF ELECTRICAL ENGINEERING EDUCATION,2019,2.0,true
+695,10.1108/JM2-02-2014-0014,Salesperson profitability in relationship marketing,JOURNAL OF MODELLING IN MANAGEMENT,2014,5.0,true
+696,10.1504/IJITM.2019.097887,Sampling method based on improved C4.5 decision tree and its application in prediction of telecom customer churn,INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY AND MANAGEMENT,2019,2.0,true
+701,,Semi-Supervised Learning Approach to Improve Machine Learning Algorithms for Churn Analysis in Telecommunication,INTERNATIONAL JOURNAL OF COMPUTER INFORMATION SYSTEMS AND INDUSTRIAL MANAGEMENT APPLICATIONS,2020,,false
+704,10.4018/jbdcn.2009070101,Service offerings for fixed-mobile convergence scenario: An integrated operator case,INTERNATIONAL JOURNAL OF BUSINESS DATA COMMUNICATIONS AND NETWORKING,2009,,true
+707,10.1166/jctn.2019.8303,Significance-based feature extraction for customer churn prediction data in the telecom sector,JOURNAL OF COMPUTATIONAL AND THEORETICAL NANOSCIENCE,2019,2.0,true
+714,10.1111/pirs.12552,Spatial models for online retail churn: Evidence from an online grocery delivery service in Madrid,PAPERS IN REGIONAL SCIENCE,2020,1.0,true
+715,10.1016/j.dss.2021.113523,Spline-rule ensemble classifiers with structured sparsity regularization for interpretable customer churn modeling,DECISION SUPPORT SYSTEMS,2021,1.0,true
+722,10.3923/rjbm.2014.412.426,Structural equation model of customer perception of service and product quality factors that affects Thai information technology customer loyalty,RESEARCH JOURNAL OF BUSINESS MANAGEMENT,2014,3.0,true
+724,,Studying on the pattern of globalized customer retention,ICIC EXPRESS LETTERS,2009,1.0,false
+725,,Subscriber churn prediction in telecommunications,WSEAS TRANSACTIONS ON MATHEMATICS,2007,,false
+726,10.5901/mjss.2014.v5n20p792,Supplier-customer relationship management and customer retention: A perspective on motor dealerships in an emerging economy,MEDITERRANEAN JOURNAL OF SOCIAL SCIENCES,2014,,true
+727,10.1016/j.tbs.2019.01.003,Survey-based measurement of transit customer loyalty: Evaluation of measures and systematic biases,TRAVEL BEHAVIOUR AND SOCIETY,2019,4.0,true
+732,10.1080/10528008.2021.1871849,TEACHING ARTIFICIAL INTELLIGENCE AND MACHINE LEARNING IN MARKETING,MARKETING EDUCATION REVIEW,2021,,true
+736,10.1108/08876041011052980,Taxonomy of service-based loyalty program members,JOURNAL OF SERVICES MARKETING,2010,17.0,true
+737,,Teaching case who renews? Who leaves? Identifying customer churn in a telecom company using big data techniques,JOURNAL OF INFORMATION SYSTEMS EDUCATION,2016,3.0,true
+743,10.1016/S1441-3582(04)70108-1,Testing dick and basu's customer loyalty model,AUSTRALASIAN MARKETING JOURNAL,2004,28.0,true
+744,10.1016/j.jretconser.2007.09.001,The CRM process in retail and service sector firms in Japan: Loyalty development and financial return,JOURNAL OF RETAILING AND CONSUMER SERVICES,2008,37.0,true
+745,10.1108/JSM-09-2012-0166,The CURE scale: a multidimensional measure of service recovery strategy,JOURNAL OF SERVICES MARKETING,2014,21.0,true
+749,10.13106/jafeb.2021.vol8.no7.0255,The Effects of Customer Value and Customer Trust on Customer Retention: An Empirical Study in Indonesia,JOURNAL OF ASIAN FINANCE ECONOMICS AND BUSINESS,2021,0.0,false
+751,10.1177/10963480211014944,The Role of Cultural Differences in Customer Retention: Evidence from the High-Contact Service Industry,JOURNAL OF HOSPITALITY AND TOURISM RESEARCH,2021,,true
+752,10.1016/j.jretconser.2021.102695,The abandonment behaviour of the branded app consumer: A study using interpretive structural modelling approach,JOURNAL OF RETAILING AND CONSUMER SERVICES,2021,,true
+753,,The application of data mining in telecommunication churn customer,"RESEARCH JOURNAL OF APPLIED SCIENCES, ENGINEERING AND TECHNOLOGY",2012,3.0,true
+754,10.4156/ijact.vol4.issue 13.21,The application of data mining to the early warning model for the high-end users of chinese telecom operators,INTERNATIONAL JOURNAL OF ADVANCEMENTS IN COMPUTING TECHNOLOGY,2012,1.0,false
+755,10.1108/08876041011031136,"The consequence of appraisal emotion, service quality, perceived value and customer satisfaction on repurchase intent in the performing arts",JOURNAL OF SERVICES MARKETING,2010,111.0,true
+756,10.1108/02652320911002331,The different roles of switching costs on the satisfaction-loyalty relationship,INTERNATIONAL JOURNAL OF BANK MARKETING,2009,53.0,true
+758,10.1108/IntR-11-2013-0253,The distinct roles of dedication-based and constraint-based mechanisms in social networking sites,INTERNET RESEARCH,2015,26.0,true
+761,10.1108/IJBM-04-2017-0077,The effect of perceived security and grievance redressal on continuance intention to use M-wallets in a developing country,INTERNATIONAL JOURNAL OF BANK MARKETING,2018,41.0,true
+762,10.3390/joitmc7020116,The effect of service quality on customer satisfaction in an automotive after-sales service,"JOURNAL OF OPEN INNOVATION: TECHNOLOGY, MARKET, AND COMPLEXITY",2021,1.0,true
+763,10.15446/innovar.v27n64.62366,"The effects of brand experiences on quality, satisfaction and loyalty: An empirical study in the telecommunications multiple-play service market [Les effets des expériences de marque sur la qualité, la satisfaction et la fidélité: Une étude empirique dans le domaine des services multiples de télécommunications] [Efeitos das experiências de marca na qualidade, na satisfação e na lealdade: Estudo empírico no setor de serviços múltiplos de telecomunicações] [Efectos de las experiencias de marca en la calidad, la satisfacción y la lealtad: Estudio empírico en el sector de servicios múltiples de telecomunicaciones]",INNOVAR,2017,11.0,true
+768,10.1108/APJML-03-2015-0039,The effects of service quality on internet service provider customers’ behaviour: A mixed methods study,ASIA PACIFIC JOURNAL OF MARKETING AND LOGISTICS,2016,24.0,true
+769,10.1108/IJWBR-11-2016-0037,The entrepreneurial influence on winery market performance – a mediation perspective,INTERNATIONAL JOURNAL OF WINE BUSINESS RESEARCH,2017,2.0,true
+773,10.5367/000000010792278383,The generation of tourism destination satisfaction,TOURISM ECONOMICS,2010,19.0,true
+774,,The impact of CRM components system on customer retention in the telecom industry: a case of Y-Telecom in Yemen,MIDDLE EAST JOURNAL OF MANAGEMENT,2019,0.0,false
+775,10.1016/j.jretconser.2017.10.007,The impact of different price promotions on customer retention,JOURNAL OF RETAILING AND CONSUMER SERVICES,2019,20.0,true
+776,10.1080/03461238.2018.1531781,The impact of geographical factors on churn prediction: an application to an insurance company in Madrid's urban area,SCANDINAVIAN ACTUARIAL JOURNAL,2019,3.0,true
+783,10.1057/dbm.2012.12,The impact of social network-based segmentation on customer loyalty in the telecommunication industry,JOURNAL OF DATABASE MARKETING AND CUSTOMER STRATEGY MANAGEMENT,2012,5.0,true
+784,10.6220/joq.201910_26(5).0001,The indirect effect of perceived value for the assessment of mobile service quality on customer loyalty,JOURNAL OF QUALITY,2019,1.0,false
+787,10.1108/02652329810206707,The mediating role of corporate image on customers’ retention decisions: An investigation in financial services,INTERNATIONAL JOURNAL OF BANK MARKETING,1998,168.0,false
+788,10.3923/ibm.2016.1833.1841,The mediating role of job engagement in the relationship between the employer brand and citizenship behavior,INTERNATIONAL BUSINESS MANAGEMENT,2016,,true
+789,10.1080/14783363.2017.1333413,The moderating effect of competitive status on the relationship between customer satisfaction and retention,TOTAL QUALITY MANAGEMENT AND BUSINESS EXCELLENCE,2019,8.0,true
+792,10.1016/j.ijresmar.2015.02.004,The predictive ability of different customer feedback metrics for retention,INTERNATIONAL JOURNAL OF RESEARCH IN MARKETING,2015,45.0,true
+795,10.1108/09604521111159816,The role of expected future use in relationship-based service retention,MANAGING SERVICE QUALITY,2011,24.0,true
+796,10.1504/IJBEX.2020.106370,The role of social influence and e-service quality in impacting loyalty for online life insurance: A SEM-based study,INTERNATIONAL JOURNAL OF BUSINESS EXCELLENCE,2020,,true
+799,10.2307/41409964,The value of it-enabled retailer learning: Personalized product recommendations and customer store loyalty in electronic markets,MIS QUARTERLY: MANAGEMENT INFORMATION SYSTEMS,2011,122.0,true
+803,10.3233/MAS-170409,Time-to-default analysis of mortgage portfolios,MODEL ASSISTED STATISTICS AND APPLICATIONS,2017,1.0,true
+805,10.1016/j.eswa.2011.09.045,Time-varying effects in the analysis of customer loyalty: A case study in insurance,EXPERT SYSTEMS WITH APPLICATIONS,2012,33.0,true
+806,10.1108/IJBM-02-2021-0072,To leave or retain? An interplay between quality digital banking services and customer satisfaction,INTERNATIONAL JOURNAL OF BANK MARKETING,2021,,true
+812,10.1504/ijtm.2003.003426,"Trust, involvement profile and customer retention - Modelling, effects and implications",INTERNATIONAL JOURNAL OF TECHNOLOGY MANAGEMENT,2003,22.0,true
+816,,UNDERSTANDING PATTERNS OF BRANDS SWITCHING RELATIONS THROUGH SOCIAL NETWORK ANALYSIS,ACTUAL PROBLEMS OF ECONOMICS,2010,1.0,false
+818,10.1108/09604520810885608,Understanding core and peripheral service quality in customer repurchase of the performing arts,MANAGING SERVICE QUALITY,2008,67.0,true
+820,10.1108/MRR-02-2020-0066,Understanding electronic and face-to-face word-of-mouth influencers: an emerging market perspective,MANAGEMENT RESEARCH REVIEW,2021,3.0,true
+827,10.1016/j.eswa.2012.01.203,Uniformly subsampled ensemble (USE) for churn management: Theory and implementation,EXPERT SYSTEMS WITH APPLICATIONS,2012,23.0,true
+828,10.1080/01969722.2015.1012892,Uplift Random Forests,CYBERNETICS AND SYSTEMS,2015,15.0,true
+831,10.1504/IJEMR.2012.051017,Using CLV for modelling churn and customer retention,INTERNATIONAL JOURNAL OF ELECTRONIC MARKETING AND RETAILING,2012,1.0,true
+833,,Using data mining in telecommunication industry: Customer’s churn prediction model,JOURNAL OF THEORETICAL AND APPLIED INFORMATION TECHNOLOGY,2016,4.0,true
+834,,Using data mining techniques to increase efficiency of customer relationship management process,"RESEARCH JOURNAL OF APPLIED SCIENCES, ENGINEERING AND TECHNOLOGY",2012,2.0,true
+835,10.1007/978-3-319-13332-4_12,Utilizing customers’ purchase and contract renewal details to predict defection in the cloud software industry,LECTURE NOTES IN COMPUTER SCIENCE (INCLUDING SUBSERIES LECTURE NOTES IN ARTIFICIAL INTELLIGENCE AND LECTURE NOTES IN BIOINFORMATICS),2014,2.0,true
+838,10.1287/mksc.18.1.77,What you don't know about customer-perceived quality: The role of customer expectation distributions,MARKETING SCIENCE,1999,233.0,false
+847,,Will they stay or will they go? Predicting customer churn in the energy sector,APPLIED MARKETING ANALYTICS,2020,,false
+0,10.1111/coin.12008,A BI-LEVEL DECISION MODEL FOR CUSTOMER CHURN ANALYSIS,COMPUTATIONAL INTELLIGENCE,2014,2.0,true
+1,10.1109/TII.2016.2547584,A Big Data Clustering Algorithm for Mitigating the Risk of Customer Churn,IEEE TRANSACTIONS ON INDUSTRIAL INFORMATICS,2016,84.0,true
+513,10.1016/j.ejor.2007.05.054,Linking structural equation modeling to Bayesian networks: Decision support for customer retention in virtual communities,EUROPEAN JOURNAL OF OPERATIONAL RESEARCH,2008,54.0,true
+515,10.1109/TSG.2014.2388078,Long-Term Retail Energy Forecasting With Consideration of Residential Customer Attrition,IEEE TRANSACTIONS ON SMART GRID,2015,28.0,true
+4,,A Comparative Assessment of the Performance of Ensemble Learning in Customer Churn Prediction,INTERNATIONAL ARAB JOURNAL OF INFORMATION TECHNOLOGY,2014,7.0,true
+5,10.1109/TII.2012.2224355,A Customer Churn Prediction Model in Telecom Industry Using Boosting,IEEE TRANSACTIONS ON INDUSTRIAL INFORMATICS,2014,55.0,true
+7,10.3390/info9110288,A Hybrid Swarm Intelligent Neural Network Model for Customer Churn Prediction and Identifying the Influencing Factors,INFORMATION,2018,5.0,true
+8,10.1287/mksc.2013.0786,A Joint Model of Usage and Churn in Contractual Settings,MARKETING SCIENCE,2013,32.0,true
+519,,Machine-Learning Techniques for Customer Retention: A Comparative Study,INTERNATIONAL JOURNAL OF ADVANCED COMPUTER SCIENCE AND APPLICATIONS,2018,20.0,true
+10,,A Model to Create Organizational Value with Big Data Analytics,COMPUTER SYSTEMS SCIENCE AND ENGINEERING,2020,2.0,true
+11,10.1155/2019/9252837,A New Approach for Construction of Geodemographic Segmentation Model and Prediction Analysis,COMPUTATIONAL INTELLIGENCE AND NEUROSCIENCE,2019,7.0,true
+521,10.1016/j.indmarman.2014.06.016,"Managing B2B customer churn, retention and profitability",INDUSTRIAL MARKETING MANAGEMENT,2014,45.0,true
+13,10.1109/TKDE.2012.50,A Novel Profit Maximizing Metric for Measuring Classification Performance of Customer Churn Prediction Models,IEEE TRANSACTIONS ON KNOWLEDGE AND DATA ENGINEERING,2013,63.0,true
+14,10.1155/2021/7160527,A Prediction Model of Customer Churn considering Customer Value: An Empirical Research of Telecom Industry in China,DISCRETE DYNAMICS IN NATURE AND SOCIETY,2021,,true
+523,10.1287/mksc.2020.1229,Managing Churn to Maximize Profits,MARKETING SCIENCE,2020,2.0,true
+16,10.1109/MCOM.001.2000258,A Robust Systematic Approach for Ensuring Optimal Telecom Service Delivery,IEEE COMMUNICATIONS MAGAZINE,2020,,true
+527,10.1080/03610918.2017.1375521,Maximum likelihood estimation for bivariate SUR Tobit modeling in presence of two right-censored dependent variables,COMMUNICATIONS IN STATISTICS: SIMULATION AND COMPUTATION,2019,3.0,true
+529,10.1287/isre.13.3.255.78,Measuring switching costs and the determinants of customer retention in Internet-enabled businesses: A study of the Online brokerage industry,INFORMATION SYSTEMS RESEARCH,2002,359.0,true
+22,10.1109/ACCESS.2020.3042657,A Survey on Churn Analysis in Various Business Domains,IEEE ACCESS,2020,,true
+535,10.14569/IJACSA.2021.0120320,Model for Predicting Customer Desertion of Telephony Service using Machine Learning,INTERNATIONAL JOURNAL OF ADVANCED COMPUTER SCIENCE AND APPLICATIONS,2021,,true
+25,10.1016/j.ijinfomgt.2018.10.005,A big data analytics model for customer churn prediction in the retiree segment,INTERNATIONAL JOURNAL OF INFORMATION MANAGEMENT,2019,30.0,true
+29,10.1007/s11235-017-0310-7,A churn prediction model for prepaid customers in telecom using fuzzy classifiers,TELECOMMUNICATION SYSTEMS,2017,18.0,true
+31,10.1016/j.dss.2016.11.007,A comparative analysis of data preparation algorithms for customer churn prediction: A case study in the telecommunication industry,DECISION SUPPORT SYSTEMS,2017,68.0,true
+544,10.1016/j.eswa.2012.03.073,Modeling partial customer churn: On the value of first product-category purchase sequences,EXPERT SYSTEMS WITH APPLICATIONS,2012,47.0,true
+35,10.1016/j.simpat.2015.03.003,A comparison of machine learning techniques for customer churn prediction,SIMULATION MODELLING PRACTICE AND THEORY,2015,150.0,true
+547,10.3390/economies7040114,Modeling the Success of Application-Based Mobile Banking,ECONOMIES,2019,3.0,true
+38,10.1007/s10257-012-0192-x,A credit assessment mechanism for wireless telecommunication debt collection: An empirical study,INFORMATION SYSTEMS AND E-BUSINESS MANAGEMENT,2013,7.0,true
+40,10.35940/ijeat.F1164.0986S319,A critical examination of different models for customer churn prediction using data mining,INTERNATIONAL JOURNAL OF ENGINEERING AND ADVANCED TECHNOLOGY,2019,,false
+45,10.1016/j.eswa.2010.07.063,A customer satisfaction inventory model for supply chain integration,EXPERT SYSTEMS WITH APPLICATIONS,2011,9.0,true
+47,10.1023/B:APIN.0000047383.53680.b6,A data mining approach for retailing bank customer attrition analysis,APPLIED INTELLIGENCE,2005,59.0,true
+560,10.1007/s10614-017-9683-7,Multi Criteria Decision Making in Financial Risk Management with a Multi-objective Genetic Algorithm,COMPUTATIONAL ECONOMICS,2018,14.0,true
+49,10.1007/s11628-013-0197-7,A data mining approach for segmentation-based importance-performance analysis (SOM-BPNN-IPA): A new framework for developing customer retention strategies,SERVICE BUSINESS,2014,7.0,true
+562,10.1016/j.eswa.2009.10.027,Multi-objective feature selection by using NSGA-II for customer churn prediction in telecommunications,EXPERT SYSTEMS WITH APPLICATIONS,2010,101.0,true
+564,10.1016/j.ijhm.2019.102446,Nature based solutions and customer retention strategy: Eliciting customer well-being experiences and self-rated mental health,INTERNATIONAL JOURNAL OF HOSPITALITY MANAGEMENT,2020,15.0,true
+53,10.1287/mksc.17.1.45,A dynamic model of the duration of the customer's relationship with a continuous service provider: The role of satisfaction,MARKETING SCIENCE,1998,1083.0,false
+55,10.1080/00207543.2012.707342,A framework for identification of high-value customers by including social network based variables for churn prediction using neuro-fuzzy techniques,INTERNATIONAL JOURNAL OF PRODUCTION RESEARCH,2013,18.0,true
+567,10.1016/j.ejor.2011.09.031,New insights into churn prediction in the telecommunication sector: A profit driven data mining approach,EUROPEAN JOURNAL OF OPERATIONAL RESEARCH,2012,215.0,true
+569,10.1108/IJQSS-08-2017-0072,New services development: a study in the context of a health organization,INTERNATIONAL JOURNAL OF QUALITY AND SERVICE SCIENCES,2018,1.0,true
+571,10.1177/1096348008317390,ORGANIZATIONAL CITIZENSHIP BEHAVIOR AND EMPLOYEE PERFORMANCE: A MODERATING EFFECT OF WORK STATUS IN RESTAURANT EMPLOYEES,JOURNAL OF HOSPITALITY & TOURISM RESEARCH,2008,43.0,true
+572,10.1108/K-07-2015-0172,Offering a hybrid approach of data mining to predict the customer churn based on bagging and boosting methods,KYBERNETES,2016,14.0,true
+61,10.1016/j.ejor.2012.06.040,A hierarchical multiple kernel support vector machine for customer churn prediction using longitudinal behavioral data,EUROPEAN JOURNAL OF OPERATIONAL RESEARCH,2012,95.0,true
+575,10.1155/2014/869628,One-Step Dynamic Classifier Ensemble Model for Customer Value Segmentation with Missing Values,MATHEMATICAL PROBLEMS IN ENGINEERING,2014,2.0,true
+66,10.3233/JIFS-190677,A hybrid classification model for churn prediction based on customer clustering,JOURNAL OF INTELLIGENT AND FUZZY SYSTEMS,2020,,true
+71,10.1509/jmkr.38.2.262.18848,A methodology for linking customer acquisition to customer retention,JOURNAL OF MARKETING RESEARCH,2001,195.0,true
+585,10.6119/JMST-016-0714-1,PREDICTING CUSTOMER RETENTION LIKELIHOOD IN THE CONTAINER SHIPPING INDUSTRY THROUGH THE DECISION TREE APPROACH,JOURNAL OF MARINE SCIENCE AND TECHNOLOGY-TAIWAN,2017,2.0,true
+74,10.1016/j.ijresmar.2013.12.003,A multi-category customer base analysis,INTERNATIONAL JOURNAL OF RESEARCH IN MARKETING,2014,16.0,true
+586,10.1007/s00521-016-2477-3,Particle classification optimization-based BP network for telecommunication customer churn prediction,NEURAL COMPUTING AND APPLICATIONS,2018,21.0,true
+79,10.1016/j.eswa.2009.10.025,A new feature set with new window techniques for customer churn prediction in land-line telecommunications,EXPERT SYSTEMS WITH APPLICATIONS,2010,35.0,true
+81,10.1016/j.ejor.2018.02.009,A new hybrid classification algorithm for customer churn prediction based on logistic regression and decision trees,EUROPEAN JOURNAL OF OPERATIONAL RESEARCH,2018,135.0,true
+593,10.1016/j.dss.2011.01.013,Performance of classification models from a user perspective,DECISION SUPPORT SYSTEMS,2011,74.0,true
+83,10.1016/j.chb.2015.08.014,A novel approach to conduct the importance-satisfaction analysis for acquiring typical user groups in business-intelligence systems,COMPUTERS IN HUMAN BEHAVIOR,2016,18.0,true
+595,10.1016/j.telpol.2020.102069,Personalized pricing for customer retention: Theory and evidence from mobile communication,TELECOMMUNICATIONS POLICY,2021,,true
+85,10.1016/j.eswa.2008.05.002,A novel decision rules approach for customer relationship management of the airline market,EXPERT SYSTEMS WITH APPLICATIONS,2009,49.0,true
+597,10.1108/IJBM-04-2017-0074,Personnel capability and customer satisfaction as predictors of customer retention in the banking sector A mediated-moderation study,INTERNATIONAL JOURNAL OF BANK MARKETING,2018,7.0,true
+87,10.1109/TEVC.2003.819264,A novel evolutionary data mining algorithm with applications to churn prediction,IEEE TRANSACTIONS ON EVOLUTIONARY COMPUTATION,2003,237.0,true
+600,,Predicting Customer Retention using XGBoost and Balancing Methods,INTERNATIONAL JOURNAL OF ADVANCED COMPUTER SCIENCE AND APPLICATIONS,2020,0.0,true
+601,10.7305/automatika.2016.01.880,Predicting Influential Mobile-Subscriber Churners using Low-level User Features,AUTOMATIKA,2015,1.0,false
+91,10.1023/B:AIRE.0000021067.66616.b0,A personalized defection detection and prevention procedure based on the self-organizing map and association rule mining: Applied to Online game site,ARTIFICIAL INTELLIGENCE REVIEW,2004,8.0,true
+603,10.1016/j.engappai.2019.103405,Predicting customer absence for automobile 4S shops: A lifecycle perspective,ENGINEERING APPLICATIONS OF ARTIFICIAL INTELLIGENCE,2020,2.0,true
+93,10.1007/s11628-018-0371-z,A predictive investigation of first-time customer retention in online reservation services,SERVICE BUSINESS,2018,3.0,true
+605,10.1007/s10257-014-0264-1,Predicting customer churn from valuable B2B customers in the logistics industry: a case study,INFORMATION SYSTEMS AND E-BUSINESS MANAGEMENT,2015,26.0,true
+607,10.1108/IMDS-12-2015-0509,Predicting customer churn in mobile industry using data mining technology,INDUSTRIAL MANAGEMENT AND DATA SYSTEMS,2017,20.0,true
+96,10.1016/j.eswa.2008.10.089,A recommender system to avoid customer churn: A case study,EXPERT SYSTEMS WITH APPLICATIONS,2009,17.0,true
+610,10.1016/j.knosys.2011.12.005,Predicting customer churn through interpersonal influence,KNOWLEDGE-BASED SYSTEMS,2012,48.0,true
+101,10.1177/0092070304263332,A three-component model of customer commitment to service providers,JOURNAL OF THE ACADEMY OF MARKETING SCIENCE,2004,522.0,true
+613,10.1016/j.eswa.2005.04.043,Predicting customer retention and profitability by using random forests and regression forests techniques,EXPERT SYSTEMS WITH APPLICATIONS,2005,189.0,true
+105,10.1007/s10479-008-0400-8,ADTreesLogit model for customer churn prediction,ANNALS OF OPERATIONS RESEARCH,2009,27.0,true
+618,10.1007/s10799-021-00323-x,Predicting diffusion dynamics and launch time strategy for mobile telecommunication services: an empirical analysis,INFORMATION TECHNOLOGY AND MANAGEMENT,2021,,true
+621,10.1007/s11634-012-0121-3,Predicting partial customer churn using Markov for discrimination for modeling first purchase sequences,ADVANCES IN DATA ANALYSIS AND CLASSIFICATION,2012,12.0,true
+113,10.3390/fi13070175,An Empirical Study on Customer Churn Behaviours Prediction Using Arabic Twitter Mining Approach,FUTURE INTERNET,2021,0.0,true
+114,10.3390/sym13040596,An Enhanced Spectral Clustering Algorithm with S-Distance,SYMMETRY-BASEL,2021,1.0,true
+115,10.1016/S0957-4174(03)00133-7,An LTV model and customer segmentation based on customer value: A case study on the wireless telecommunication industry,EXPERT SYSTEMS WITH APPLICATIONS,2004,250.0,true
+625,10.1007/s11227-019-03081-4,Predicting the customer's opinion on amazon products using selective memory architecture-based convolutional neural network,JOURNAL OF SUPERCOMPUTING,2020,4.0,true
+117,10.1016/j.eswa.2021.114861,An agent-based system for modeling users? acquisition and retention in startup apps,EXPERT SYSTEMS WITH APPLICATIONS,2021,0.0,true
+628,10.1057/jors.2016.8,Predicting time-to-chum of prepaid mobile telephone customers using social network analysis,JOURNAL OF THE OPERATIONAL RESEARCH SOCIETY,2016,8.0,true
+630,10.1080/16184742.2014.944199,Predicting which season ticket holders will renew and which will not,EUROPEAN SPORT MANAGEMENT QUARTERLY,2014,25.0,true
+120,10.1057/palgrave.jors.2600941,An analysis of customer retention and insurance claim patterns using data mining: A case study,JOURNAL OF THE OPERATIONAL RESEARCH SOCIETY,2000,78.0,true
+633,10.1109/TG.2020.2992282,Prediction of Player Churn and Disengagement Based on User Activity Data of a Freemium Online Strategy Game,IEEE TRANSACTIONS ON GAMES,2021,,true
+122,10.1504/IJCAT.2015.071977,An analysis of customer retention rates by time series data mining,INTERNATIONAL JOURNAL OF COMPUTER APPLICATIONS IN TECHNOLOGY,2015,3.0,true
+127,10.1002/int.22421,An early warning model for customer churn prediction in telecommunication sector based on improved bat algorithm to optimize ELM,INTERNATIONAL JOURNAL OF INTELLIGENT SYSTEMS,2021,,true
+642,10.1109/TG.2018.2871215,Profit Optimizing Churn Prediction for Long-Term Loyal Customers in Online Games,IEEE TRANSACTIONS ON GAMES,2020,3.0,true
+131,10.1016/j.eswa.2013.04.020,An effective hybrid learning system for telecommunication churn prediction,EXPERT SYSTEMS WITH APPLICATIONS,2013,58.0,true
+643,10.1016/j.ejor.2018.11.072,Profit driven decision trees for churn prediction,EUROPEAN JOURNAL OF OPERATIONAL RESEARCH,2020,16.0,true
+133,10.1007/s10586-017-1172-1,An efficient system for customer churn prediction through particle swarm optimization based feature selection model with simulated annealing,CLUSTER COMPUTING,2019,10.0,true
+644,10.1016/j.ejor.2018.11.072,Profit driven decision trees for churn prediction,EUROPEAN JOURNAL OF OPERATIONAL RESEARCH,2020,11.0,true
+645,10.1016/j.swevo.2017.10.010,Profit maximizing logistic model for customer churn prediction using genetic algorithms,SWARM AND EVOLUTIONARY COMPUTATION,2018,32.0,true
+136,10.1016/j.ins.2017.04.015,An empirical comparison of techniques for the class imbalance problem in churn prediction,INFORMATION SCIENCES,2017,68.0,true
+648,10.3233/IDA-130625,Profit optimizing customer churn prediction with Bayesian network classifiers,INTELLIGENT DATA ANALYSIS,2014,25.0,true
+138,10.1016/j.eswa.2011.04.007,An empirical evaluation of rotation-based ensemble classifiers for customer churn prediction,EXPERT SYSTEMS WITH APPLICATIONS,2011,87.0,true
+650,10.1089/big.2018.0015,Profit-Based Model Selection for Customer Retention Using Individual Customer Lifetime Values,BIG DATA,2018,5.0,true
+652,10.1016/j.asoc.2015.05.058,Profit-based feature selection using support vector machines - General framework and an application for customer retention,APPLIED SOFT COMPUTING JOURNAL,2015,27.0,true
+147,10.1016/j.eswa.2010.07.049,An extended support vector machine forecasting framework for customer churn in e-commerce,EXPERT SYSTEMS WITH APPLICATIONS,2011,49.0,true
+660,10.3141/2144-13,Quantifying the Benefits Application of Customer Loyalty Modeling in Public Transportation Context,TRANSPORTATION RESEARCH RECORD,2010,44.0,true
+149,10.1007/s12065-019-00282-x,An improved analytical approach for customer churn prediction using Grey Wolf Optimization approach based on stochastic customer profiling over a retail shopping analysis: CUPGO,EVOLUTIONARY INTELLIGENCE,2021,1.0,true
+662,10.1007/s00521-014-1652-7,RFID-based intelligent shopping environment: a comprehensive evaluation framework with neural computing approach,NEURAL COMPUTING AND APPLICATIONS,2014,12.0,true
+666,10.1509/jmkr.41.1.31.25086,Recapturing Lost Customers,JOURNAL OF MARKETING RESEARCH,2004,130.0,true
+156,10.7232/iems.2020.19.2.476,Analysis of Purchase History Data Based on a New Latent Class Model for RFM Analysis,INDUSTRIAL ENGINEERING AND MANAGEMENT SYSTEMS,2020,0.0,true
+669,10.1016/j.eswa.2012.01.014,Reconciling performance and interpretability in customer churn prediction using ensemble learning based on generalized additive models,EXPERT SYSTEMS WITH APPLICATIONS,2012,30.0,true
+679,10.1108/MSQ-11-2013-0251,Retaining customers after service failure recoveries: A contingency model,MANAGING SERVICE QUALITY,2014,28.0,true
+682,10.1509/jmr.16.0163,Retention Futility: Targeting High-Risk Customers Might Be Ineffective,JOURNAL OF MARKETING RESEARCH,2018,41.0,true
+685,,Review of Data Mining Techniques for Churn Prediction in Telecom,JOURNAL OF INFORMATION AND ORGANIZATIONAL SCIENCES,2015,10.0,true
+174,10.1016/j.ejor.2014.01.004,Assessing the impact of derived behavior information on customer attrition in the financial service industry,EUROPEAN JOURNAL OF OPERATIONAL RESEARCH,2014,11.0,true
+687,10.3233/IDA-130630,Robust classification of imbalanced data using one-class and two-class SVM-based multiclassifiers,INTELLIGENT DATA ANALYSIS,2014,20.0,true
+178,10.1287/mnsc.2013.1842,Balancing Acquisition and Retention Spending for Firms with Limited Capacity,MANAGEMENT SCIENCE,2014,15.0,true
+181,10.1140/epjds/s13688-018-0165-5,Behavioral attributes and financial churn prediction,EPJ DATA SCIENCE,2018,10.0,true
+693,,STRUCTURAL MODELING AND MAPPING OF M-BANKING INFLUENCERS IN INDIA,JOURNAL OF ELECTRONIC COMMERCE RESEARCH,2012,19.0,true
+183,10.1057/s41274-016-0176-1,Benchmarking sampling techniques for imbalance learning in churn prediction,JOURNAL OF THE OPERATIONAL RESEARCH SOCIETY,2018,16.0,true
+697,10.1016/j.tele.2016.08.022,Satisfaction and switching intention in mobile services: Comparing lock-in and free contracts in the Spanish market,TELEMATICS AND INFORMATICS,2017,16.0,true
+186,10.1016/j.eswa.2010.08.023,Building comprehensible customer churn prediction models with advanced rule induction techniques,EXPERT SYSTEMS WITH APPLICATIONS,2011,182.0,true
+699,,Semantic structures of business analytics research: Applying text mining methods,INFORMATION RESEARCH,2020,,true
+190,10.1016/j.eswa.2014.09.024,Business intelligence in banking: A literature analysis from 2002 to 2013 using text mining and latent Dirichlet allocation,EXPERT SYSTEMS WITH APPLICATIONS,2015,168.0,true
+702,10.1016/j.eswa.2007.07.036,Separating financial from commercial customer churn: A modeling step towards resolving the conflict between the sales and credit department,EXPERT SYSTEMS WITH APPLICATIONS,2008,32.0,true
+705,,Service quality analysis and improvement: Development of a systematic framework,INTERNATIONAL JOURNAL OF INDUSTRIAL ENGINEERING : THEORY APPLICATIONS AND PRACTICE,2006,10.0,false
+708,10.1016/j.asoc.2013.09.017,Social network analysis for customer churn prediction,APPLIED SOFT COMPUTING JOURNAL,2014,82.0,true
+198,10.1109/TCIAIG.2015.2401979,Churn Prediction in Online Games Using Players' Login Records: A Frequency Analysis Approach,IEEE TRANSACTIONS ON COMPUTATIONAL INTELLIGENCE AND AI IN GAMES,2015,28.0,true
+710,10.1016/j.eswa.2017.05.028,"Social network analytics for churn prediction in telco: Model building, evaluation and network architecture",EXPERT SYSTEMS WITH APPLICATIONS,2017,36.0,true
+712,10.1287/mksc.2017.1057,Some Customers Would Rather Leave Without Saying Goodbye,MARKETING SCIENCE,2018,5.0,true
+201,10.1111/exsy.12384,Churn prediction and social neighbour influences for different types of user groups in virtual worlds,EXPERT SYSTEMS,2019,4.0,true
+716,10.1108/IJCHM-05-2016-0247,Star power: the effect of star rating on service recovery in the hotel industry,INTERNATIONAL JOURNAL OF CONTEMPORARY HOSPITALITY MANAGEMENT,2018,8.0,true
+206,10.30534/ijatcse/2019/60832019,Churn prediction using attention based Autoencoder network,INTERNATIONAL JOURNAL OF ADVANCED TRENDS IN COMPUTER SCIENCE AND ENGINEERING,2019,2.0,false
+207,10.3233/IDA-150774,Churn prediction via support vector classification: An empirical comparison,INTELLIGENT DATA ANALYSIS,2015,4.0,true
+718,10.1016/j.ijpe.2015.06.015,Strategic agility of Korean small and medium enterprises and its influence on operational and firm performance,INTERNATIONAL JOURNAL OF PRODUCTION ECONOMICS,2015,59.0,true
+720,10.1111/j.1468-0394.2005.00317.x,Strategies for preventing defection based on the mean time to defection and their implementations on a self-organizing map,EXPERT SYSTEMS,2005,6.0,true
+214,10.1177/1094670515616376,Comparing Churn Prediction Techniques and Assessing Their Performance: A Contingent Perspective,JOURNAL OF SERVICE RESEARCH,2016,17.0,true
+216,10.1109/ACCESS.2016.2619719,Comparing Oversampling Techniques to Handle the Class Imbalance Problem: A Customer Churn Prediction Case Study,IEEE ACCESS,2016,107.0,true
+728,10.1016/j.ijinfomgt.2021.102357,Swarm intelligence goal-oriented approach to data-driven innovation in customer churn management,INTERNATIONAL JOURNAL OF INFORMATION MANAGEMENT,2021,2.0,true
+730,10.1108/JOSM-04-2014-0101,"Switching experience, customer satisfaction, and switching costs in the ICT industry",JOURNAL OF SERVICE MANAGEMENT,2015,31.0,true
+219,10.1016/S0167-8116(03)00014-4,Comparing complete and partial classification for identifying customers at risk,INTERNATIONAL JOURNAL OF RESEARCH IN MARKETING,2003,25.0,true
+733,10.25300/MISQ/2018/13211,TOP PERSUADER PREDICTION FOR SOCIAL NETWORKS,MIS QUARTERLY,2018,17.0,true
+734,10.1108/IJQRM-10-2018-0266,TQM practices and its performance effects - an integrated model,INTERNATIONAL JOURNAL OF QUALITY & RELIABILITY MANAGEMENT,2019,10.0,true
+224,10.1016/j.cor.2005.11.007,Computer assisted customer churn management: State-of-the-art and future trends,COMPUTERS AND OPERATIONS RESEARCH,2007,157.0,true
+226,10.1007/s00607-018-0633-6,Computing efficient features using rough set theory combined with ensemble classification techniques to improve the customer churn prediction in telecommunication sector,COMPUTING,2018,12.0,true
+738,10.1007/s00500-009-0500-7,Team situation awareness measure using semantic utility functions for supporting dynamic decision-making,SOFT COMPUTING,2010,4.0,true
+740,10.3390/app11114742,Telecom Churn Prediction System Based on Ensemble Learning Using Feature Grouping,APPLIED SCIENCES-BASEL,2021,0.0,true
+230,10.1016/j.ijinfomgt.2020.102106,Consumers response towards mobile commerce applications: S-O-R approach,INTERNATIONAL JOURNAL OF INFORMATION MANAGEMENT,2020,32.0,true
+742,,Telecom customer churn analysis,JOURNAL OF ADVANCED RESEARCH IN DYNAMICAL AND CONTROL SYSTEMS,2019,,false
+746,10.1509/jmkr.46.2.163,The Diffusion of Services,JOURNAL OF MARKETING RESEARCH,2009,83.0,true
+235,10.1016/j.jhtm.2020.09.002,Corporate social responsibility (CSR) as a customer satisfaction and retention strategy in the chain restaurant sector,JOURNAL OF HOSPITALITY AND TOURISM MANAGEMENT,2020,9.0,true
+747,10.1016/j.intmar.2016.05.002,The Effects of Channel Experiences and Direct Marketing on Customer Retention in Multichannel Settings,JOURNAL OF INTERACTIVE MARKETING,2016,19.0,true
+237,10.1108/JCM-10-2019-3459,Corporate social responsibility and customer retention: evidence from the telecommunication industry in Ghana,JOURNAL OF CONSUMER MARKETING,2021,2.0,true
+750,10.1093/jcr/ucy062,The Fun and Function of Uncertainty: Uncertain Incentives Reinforce Repetition Decisions,JOURNAL OF CONSUMER RESEARCH,2019,12.0,true
+240,10.1016/j.eswa.2011.06.028,Credit card churn forecasting by logistic regression and decision tree,EXPERT SYSTEMS WITH APPLICATIONS,2011,100.0,true
+242,10.1016/j.ijinfomgt.2018.08.015,Cross-company customer churn prediction in telecommunication: A comparison of data transformation methods,INTERNATIONAL JOURNAL OF INFORMATION MANAGEMENT,2019,18.0,true
+245,10.1142/S0219622014500680,Customer Churn Prediction Based on Feature Clustering and Nonparallel Support Vector Machine,INTERNATIONAL JOURNAL OF INFORMATION TECHNOLOGY & DECISION MAKING,2014,6.0,true
+246,,Customer Churn Prediction Model and Identifying Features to Increase Customer Retention based on User Generated Content,INTERNATIONAL JOURNAL OF ADVANCED COMPUTER SCIENCE AND APPLICATIONS,2020,0.0,true
+247,10.1142/S1469026819500032,Customer Churn Prediction with Feature Embedded Convolutional Neural Network: An Empirical Study in the Internet Funds Industry,INTERNATIONAL JOURNAL OF COMPUTATIONAL INTELLIGENCE AND APPLICATIONS,2019,2.0,true
+759,10.1108/MRR-11-2014-0258,The effect of CRM implementation on pharmaceutical industry's profitability The case of Tunisia,MANAGEMENT RESEARCH REVIEW,2016,5.0,true
+250,10.14569/IJACSA.2021.0120326,Customer Retention: Detecting Churners in Telecoms Industry using Data Mining Techniques,INTERNATIONAL JOURNAL OF ADVANCED COMPUTER SCIENCE AND APPLICATIONS,2021,,true
+764,10.1108/JIMA-06-2019-0136,The effects of customer equity and religious motivation on customer retention and switching intention A study of the Egyptian banking sector,JOURNAL OF ISLAMIC MARKETING,2020,3.0,true
+253,10.1108/IJBM-04-2019-0151,Customer attrition analysis in the securities industry: a large-scale field study in Korea,INTERNATIONAL JOURNAL OF BANK MARKETING,2020,1.0,true
+766,10.1016/j.jretconser.2017.02.012,"The effects of distributive, procedural, and interactional justice on customer retention: An empirical investigation in the mobile telecom industry in Tunisia",JOURNAL OF RETAILING AND CONSUMER SERVICES,2017,22.0,true
+255,10.1016/j.eswa.2013.05.069,Customer attrition in retailing: An application of Multivariate Adaptive Regression Splines,EXPERT SYSTEMS WITH APPLICATIONS,2013,27.0,true
+771,10.1016/j.elerap.2016.04.003,The gamma CUSUM chart method for online customer churn prediction,ELECTRONIC COMMERCE RESEARCH AND APPLICATIONS,2016,14.0,true
+264,10.1016/j.eswa.2009.05.032,Customer churn prediction by hybrid neural networks,EXPERT SYSTEMS WITH APPLICATIONS,2009,159.0,true
+777,10.1108/JIMA-03-2016-0024,The impact of internal and external market orientation on the performance of non-conventional Islamic financial institutions,JOURNAL OF ISLAMIC MARKETING,2018,9.0,true
+266,10.1186/s40537-019-0191-6,Customer churn prediction in telecom using machine learning in big data platform,JOURNAL OF BIG DATA,2019,60.0,true
+779,10.1080/0267257X.2017.1295094,The impact of personalised incentives on the profitability of customer retention campaigns,JOURNAL OF MARKETING MANAGEMENT,2017,8.0,true
+268,10.1016/j.jbusres.2018.03.003,Customer churn prediction in telecommunication industry using data certainty,JOURNAL OF BUSINESS RESEARCH,2019,50.0,true
+781,10.1108/MSQ-04-2013-0072,The impact of relational bonds on brand loyalty: The mediating effect of brand relationship quality,MANAGING SERVICE QUALITY,2014,38.0,true
+271,10.1016/j.eswa.2011.08.024,Customer churn prediction in telecommunications,EXPERT SYSTEMS WITH APPLICATIONS,2012,147.0,true
+273,10.1016/j.jbusres.2012.12.008,Customer churn prediction in the online gambling industry: The beneficial effect of ensemble learning,JOURNAL OF BUSINESS RESEARCH,2013,70.0,true
+785,10.1108/09564230810891905,The influence of selling behaviors on customer relationships in financial services,INTERNATIONAL JOURNAL OF SERVICE INDUSTRY MANAGEMENT,2008,43.0,true
+275,10.1016/j.neucom.2016.12.009,Customer churn prediction in the telecommunication sector using a rough set approach,NEUROCOMPUTING,2017,77.0,true
+790,10.1088/1742-5468/2008/12/P12014,The network of corporate clients: Customer attrition at commercial banks,JOURNAL OF STATISTICAL MECHANICS: THEORY AND EXPERIMENT,2008,2.0,true
+279,10.1016/j.eswa.2008.06.121,Customer churn prediction using improved balanced random forests,EXPERT SYSTEMS WITH APPLICATIONS,2009,207.0,true
+793,10.1108/09564230910978539,The relationship between service quality and retention within the automated and traditional contexts of retail banking,JOURNAL OF SERVICE MANAGEMENT,2009,61.0,true
+797,10.1186/s40537-021-00500-3,The use of knowledge extraction in predicting customer churn in B2B,JOURNAL OF BIG DATA,2021,,true
+800,10.1080/03610918.2011.589732,Three Categories Customer Churn Prediction Based on the Adjusted Real Adaboost,COMMUNICATIONS IN STATISTICS-SIMULATION AND COMPUTATION,2011,3.0,true
+289,10.1016/j.eswa.2012.07.006,Customer event history for churn prediction: How long is long enough?,EXPERT SYSTEMS WITH APPLICATIONS,2012,34.0,true
+802,,Time-to-Event Prediction with Neural Networks and Cox Regression,JOURNAL OF MACHINE LEARNING RESEARCH,2019,19.0,true
+291,10.1108/03090560510572061,"Customer intention to return online: Price perception, attribute-level performance, and satisfaction unfolding over time",EUROPEAN JOURNAL OF MARKETING,2005,221.0,true
+808,10.1016/j.knosys.2006.10.003,Toward a hybrid data mining model for customer retention,KNOWLEDGE-BASED SYSTEMS,2007,81.0,true
+810,10.1108/03090560710773363,Trust determinants and outcomes in global B2B services,EUROPEAN JOURNAL OF MARKETING,2007,139.0,true
+813,10.1016/S0957-4174(02)00030-1,Turning telecommunications call details to churn prediction: A data mining approach,EXPERT SYSTEMS WITH APPLICATIONS,2002,280.0,true
+815,10.24818/18423264/54.4.20.19,UNDERSTANDING CUSTOMER CHURN PREDICTION RESEARCH WITH STRUCTURAL TOPIC MODELS,ECONOMIC COMPUTATION AND ECONOMIC CYBERNETICS STUDIES AND RESEARCH,2020,1.0,true
+304,10.1023/A:1006676015154,Customer retention via data mining,ARTIFICIAL INTELLIGENCE REVIEW,2000,62.0,true
+817,10.18267/j.cebr.262,USING THE ANALYTICAL PART OF CRM IN SMALL AND MEDIUM-SIZED ENTERPRISES IN THE CZECH REPUBLIC,CENTRAL EUROPEAN BUSINESS REVIEW,2021,0.0,true
+306,10.1007/s10845-007-0059-z,Customer segmentation based on survival character,JOURNAL OF INTELLIGENT MANUFACTURING,2007,20.0,true
+308,10.1016/j.cie.2020.106476,Customer switching behavior analysis in the telecommunication industry via push-pull-mooring framework: A machine learning approach,COMPUTERS AND INDUSTRIAL ENGINEERING,2020,4.0,true
+821,10.1108/MIP-07-2017-0149,Understanding marketing resources and size in agro-based enterprises,MARKETING INTELLIGENCE AND PLANNING,2018,3.0,true
+823,10.1109/TNET.2020.2981514,Understanding the Ecosystem and Addressing the Fundamental Concerns of Commercial MVNO,IEEE-ACM TRANSACTIONS ON NETWORKING,2020,1.0,true
+825,10.1016/j.jbusres.2008.10.020,Understanding the psychological process underlying customer satisfaction and retention in a relational service,JOURNAL OF BUSINESS RESEARCH,2009,48.0,true
+829,,Use of Logistic Regression for Understanding and Prediction of Customer Churn in Telecommunications,STATISTIKA-STATISTICS AND ECONOMY JOURNAL,2019,0.0,true
+321,10.1177/0037549717743106,Data-driven agent-based exploration of customer behavior,SIMULATION,2018,12.0,true
+323,10.4018/IJCINI.2020010101,Deep Convolutional Neural Networks for Customer Churn Prediction Analysis,INTERNATIONAL JOURNAL OF COGNITIVE INFORMATICS AND NATURAL INTELLIGENCE,2020,0.0,true
+836,10.1016/j.eswa.2009.06.076,Variable selection by association rules for customer churn prediction of multimedia on demand,EXPERT SYSTEMS WITH APPLICATIONS,2010,65.0,true
+325,10.1509/jmkr.43.2.204,Defection detection: Measuring and understanding the predictive accuracy of customer churn models,JOURNAL OF MARKETING RESEARCH,2006,309.0,true
+327,10.1109/TC.2020.2995881,Detection of SLA Violation for Big Data Analytics Applications in Cloud,IEEE TRANSACTIONS ON COMPUTERS,2021,,true
+839,10.1016/j.ejor.2018.05.038,When to adopt a service innovation: Nash equilibria in a competitive diffusion framework,EUROPEAN JOURNAL OF OPERATIONAL RESEARCH,2018,1.0,true
+841,10.1002/mar.20121,Why on-line customers remain with a particular E-retailer: An integrative model and empirical evidence,PSYCHOLOGY AND MARKETING,2006,121.0,true
+843,10.1016/j.ins.2019.12.075,Why you should stop predicting customer churn and start using uplift models,INFORMATION SCIENCES,2021,8.0,true
+333,10.1186/s40854-016-0029-6,Developing a prediction model for customer churn from electronic banking services using data mining,FINANCIAL INNOVATION,2016,34.0,true
+845,10.1108/JOSM-06-2019-0173,Will the customers be happy? Identifying unsatisfied customers from service encounter data,JOURNAL OF SERVICE MANAGEMENT,2021,1.0,true
+337,10.1080/02642060600898252,Developing the profiles of supermarket customers through data mining,SERVICE INDUSTRIES JOURNAL,2006,21.0,true
+340,10.1108/K-03-2013-0045,Dimensionality and data reduction in telecom churn prediction,KYBERNETES,2014,11.0,true
+342,10.1166/sl.2013.2672,Distributed Customer Churn Prediction Model Based on Multi-Agent in Sensor Networks,SENSOR LETTERS,2013,0.0,false
+343,10.1016/j.knosys.2012.04.023,Distributed customer behavior prediction using multiplex data: A collaborative MK-SVM approach,KNOWLEDGE-BASED SYSTEMS,2012,26.0,true
+351,10.1016/j.eswa.2020.113779,Dynamic behavior based churn prediction in mobile telecom,EXPERT SYSTEMS WITH APPLICATIONS,2020,4.0,true
+353,10.1016/j.eswa.2014.06.018,Dynamic churn prediction framework with more effective use of rare event data: The case of private banking,EXPERT SYSTEMS WITH APPLICATIONS,2014,47.0,true
+355,10.1016/j.ipm.2021.102706,Dynamic customer churn prediction strategy for business intelligence using text analytics with evolutionary optimization algorithms,INFORMATION PROCESSING AND MANAGEMENT,2021,1.0,true
+358,10.1016/j.eswa.2017.04.056,Early churn prediction with personalized targeting in mobile social games,EXPERT SYSTEMS WITH APPLICATIONS,2017,34.0,true
+360,10.1108/JMD-12-2016-0303,"Effect of commitment and customers' satisfaction on the relationship between service quality and customer retention in rural banks in Makassar, Indonesia",JOURNAL OF MANAGEMENT DEVELOPMENT,2018,3.0,true
+364,10.1016/j.eswa.2010.07.134,Employee churn prediction,EXPERT SYSTEMS WITH APPLICATIONS,2011,65.0,true
+366,10.3390/info10090274,Encrypting and Preserving Sensitive Attributes in Customer Churn Data Using Novel Dragonfly Based Pseudonymizer Approach,INFORMATION,2019,0.0,true
+372,,Enhancing enterprise decisions through organizational data mining,JOURNAL OF COMPUTER INFORMATION SYSTEMS,2002,11.0,true
+378,10.1080/01605682.2020.1776166,Estimating customer churn under competing risks,JOURNAL OF THE OPERATIONAL RESEARCH SOCIETY,2021,2.0,true
+386,10.1016/j.tranpol.2018.10.011,Exploring intercity passengers' attitudes and loyalty to intercity passenger rail: Evidence from an on-board survey,TRANSPORT POLICY,2019,6.0,true
+388,10.1007/s00521-018-3678-8,Exploring nested ensemble learners using overproduction and choose approach for churn prediction in telecom industry,NEURAL COMPUTING AND APPLICATIONS,2020,1.0,true
+390,10.1108/APJML-03-2016-0061,Exploring the service profit chain in a Thai bank,ASIA PACIFIC JOURNAL OF MARKETING AND LOGISTICS,2017,9.0,true
+398,10.1108/DTA-03-2019-0043,Feature intersection for agent-based customer churn prediction,DATA TECHNOLOGIES AND APPLICATIONS,2019,1.0,true
+401,10.1007/s10115-013-0722-y,Feature-selection-based dynamic transfer ensemble model for customer churn prediction,KNOWLEDGE AND INFORMATION SYSTEMS,2015,35.0,true
+403,10.1109/MNET.2014.6963808,Fiber and Wavelength Open Access in WDM and TWDM Passive Optical Networks,IEEE NETWORK,2014,14.0,true
+409,10.1016/j.eswa.2008.08.050,Genetic algorithm based neural network approaches for predicting churn in cellular wireless network services,EXPERT SYSTEMS WITH APPLICATIONS,2009,84.0,true
+411,10.1016/j.jbusres.2021.01.022,Giant fight: Customer churn prediction in traditional broadcast industry,JOURNAL OF BUSINESS RESEARCH,2021,3.0,true
+413,10.1016/j.eswa.2008.05.027,Handling class imbalance in customer churn prediction,EXPERT SYSTEMS WITH APPLICATIONS,2009,272.0,true
+417,10.3233/JIFS-190242,High relevancy low redundancy vague set based feature selection method for telecom dataset,JOURNAL OF INTELLIGENT AND FUZZY SYSTEMS,2019,2.0,true
+421,10.1108/08876041211215293,How customer voice contributes to stronger service provider relationships,JOURNAL OF SERVICES MARKETING,2012,20.0,true
+425,10.1016/j.jretconser.2021.102578,How do firms handle variability in customer experience? A dynamic approach to better understanding customer retention,JOURNAL OF RETAILING AND CONSUMER SERVICES,2021,,true
+430,10.1016/j.ejor.2021.05.035,How training on multiple time slices improves performance in churn prediction,EUROPEAN JOURNAL OF OPERATIONAL RESEARCH,2021,,true
+432,10.1080/10919390902821291,Hybrid Models Using Unsupervised Clustering for Prediction of Customer Churn,JOURNAL OF ORGANIZATIONAL COMPUTING AND ELECTRONIC COMMERCE,2009,28.0,true
+433,10.1007/s00521-018-3548-4,Hybrid PPFCM-ANN model: an efficient system for customer churn prediction through probabilistic possibilistic fuzzy clustering and artificial neural network,NEURAL COMPUTING AND APPLICATIONS,2019,6.0,true
+440,,INITIALIZING GENETIC PROGRAMMING USING FUZZY CLUSTERING AND ITS APPLICATION IN CHURN PREDICTION IN THE TELECOM INDUSTRY,MALAYSIAN JOURNAL OF COMPUTER SCIENCE,2015,4.0,true
+441,10.22598/mt/2018.30.2.165,INVESTIGATING THE IMPACT OF SALESPERSONS' USE OF TECHNOLOGY AND SOCIAL MEDIA ON THEIR CUSTOMER RELATIONSHIP PERFORMANCE IN B2B SETTINGS,MARKET-TRZISTE,2018,3.0,true
+444,10.1108/IJCHM-05-2018-0376,"Impact of core-product and service-encounter quality, attitude, image, trust and love on repurchase Full-service vs low-cost carriers in South Korea",INTERNATIONAL JOURNAL OF CONTEMPORARY HOSPITALITY MANAGEMENT,2019,17.0,true
+447,10.1108/IJBM-12-2019-0460,Impact of website attributes on customer engagement in banking: a solicitation of stimulus-organism-response theory,INTERNATIONAL JOURNAL OF BANK MARKETING,2020,25.0,true
+449,10.1016/j.eswa.2014.05.014,Improved churn prediction in telecommunication industry by analyzing a large network,EXPERT SYSTEMS WITH APPLICATIONS,2014,53.0,true
+451,10.1016/j.asoc.2014.08.041,Improved churn prediction in telecommunication industry using data mining techniques,APPLIED SOFT COMPUTING JOURNAL,2014,86.0,true
+453,10.1007/s10586-017-0933-1,Improved credit card churn prediction based on rough clustering and supervised learning techniques,CLUSTER COMPUTING,2018,11.0,true
+455,10.1016/j.eswa.2009.07.029,Improved marketing decision making in a customer churn prediction context using generalized additive models,EXPERT SYSTEMS WITH APPLICATIONS,2010,65.0,true
+458,10.1016/j.eswa.2008.07.021,Improving customer attrition prediction by integrating emotions from client/company interaction emails and evaluating multiple classifiers,EXPERT SYSTEMS WITH APPLICATIONS,2009,88.0,true
+463,10.1016/j.dss.2005.02.004,Incorporating sequential information into traditional classification models by using an element/position-sensitive SAM,DECISION SUPPORT SYSTEMS,2006,39.0,true
+465,10.1016/j.ijforecast.2019.03.029,Incorporating textual information in customer churn prediction models based on a convolutional neural network,INTERNATIONAL JOURNAL OF FORECASTING,2020,13.0,true
+467,10.33889/IJMEMS.2017.2.2-011,Influence of Customer Attrition on Diffusion of Business Education Services,INTERNATIONAL JOURNAL OF MATHEMATICAL ENGINEERING AND MANAGEMENT SCIENCES,2017,1.0,true
+472,10.1109/ACCESS.2021.3073776,Integrated Churn Prediction and Customer Segmentation Framework for Telco Business,IEEE ACCESS,2021,1.0,true
+474,10.1002/jtr.1982,"Integrating Muslim Customer Perceived Value, Satisfaction, Loyalty and Retention in the Tourism Industry: An empirical study",INTERNATIONAL JOURNAL OF TOURISM RESEARCH,2015,100.0,true
+477,10.1080/21681015.2016.1155668,Integrating fuzzy Kano model with importance-performance analysis to identify the key determinants of customer retention for airline services,JOURNAL OF INDUSTRIAL AND PRODUCTION ENGINEERING,2016,12.0,true
+479,10.1016/j.im.2008.01.005,Integrating the voice of customers through call center emails into a decision support system for chum prediction,INFORMATION & MANAGEMENT,2008,83.0,true
+481,10.1007/s10586-017-1154-3,Intelligent churn prediction for telecom using GP-AdaBoost learning and PSO undersampling,CLUSTER COMPUTING,2019,13.0,true
+483,10.1007/s10489-013-0440-x,Intelligent churn prediction in telecom: Employing mRMR feature selection and RotBoost based ensemble classification,APPLIED INTELLIGENCE,2013,43.0,true
+486,10.1002/dir.20106,Investigating cross-buying and customer loyalty,JOURNAL OF INTERACTIVE MARKETING,2008,54.0,true
+492,10.1016/j.eswa.2004.02.002,"Investigating the role of product features in preventing customer churn, by using survival analysis and choice modeling: The case of financial services",EXPERT SYSTEMS WITH APPLICATIONS,2004,82.0,true
+494,10.1108/OIR-02-2020-0048,Investigation of customer churn insights and intelligence from social media: a netnographic research,ONLINE INFORMATION REVIEW,2021,1.0,true
+496,10.1007/s11227-017-2149-9,Just-in-time customer churn prediction in the telecommunication sector,JOURNAL OF SUPERCOMPUTING,2020,12.0,true
+498,10.1007/s10586-017-0843-2,K- local maximum margin feature extraction algorithm for churn prediction in telecom,CLUSTER COMPUTING,2017,15.0,true
+501,10.1080/1528008X.2017.1331153,Key Determinants of Upscale Restaurant Patrons' Repeat Purchase Behavior: Testing the Impact of Inertia,JOURNAL OF QUALITY ASSURANCE IN HOSPITALITY & TOURISM,2018,2.0,true
+505,10.1007/s12559-018-9608-3,Large-scale Ensemble Model for Customer Churn Prediction in Search Ads,COGNITIVE COMPUTATION,2019,11.0,true
+508,10.1016/j.knosys.2020.106586,Leveraging unstructured call log data for customer churn prediction,KNOWLEDGE-BASED SYSTEMS,2021,3.0,true
+510,10.2196/22184,Lifelog Data-Based Prediction Model of Digital Health Care App Customer Churn: Retrospective Observational Study,JOURNAL OF MEDICAL INTERNET RESEARCH,2021,0.0,true

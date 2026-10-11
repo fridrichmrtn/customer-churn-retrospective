@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite this code and reference-results package using the metadata below. The accompanying paper is an unpublished manuscript under review."
+type: software
+title: "Two Decades in Review: A Structural Topic Modeling Exploration of Customer Churn Prediction Research — research package"
+authors:
+  - family-names: Fridrich
+    given-names: Martin
+  - family-names: Doubravský
+    given-names: Karel
+  - family-names: Dostál
+    given-names: Petr
+abstract: "Code and reference results for the accompanying unpublished manuscript under review. This metadata cites the research package, not a published journal article."
+repository-code: "https://github.com/fridrichmrtn/customer-churn-retrospective"
+license: MIT
