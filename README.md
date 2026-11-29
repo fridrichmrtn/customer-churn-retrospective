@@ -1,6 +1,6 @@
 # Customer churn retrospective
 
-Code and reference results accompanying **“Two Decades in Review: A Structural Topic Modeling Exploration of Customer Churn Prediction Research”**, by Martin Fridrich, Karel Doubravský and Petr Dostál. The paper is an **unpublished manuscript under review**. This repository is the research package; its citation does not imply publication of the paper.
+Code and reference results accompanying **“Two Decades in Review: A Structural Topic Modeling Exploration of Customer Churn Prediction Research”**, by Martin Fridrich, Karel Doubravský and Petr Dostál. The paper has been accepted for publication in *Periodica Polytechnica Social and Management Sciences*. This repository is its research package.
 
 The package provides the complete 47-topic prevalence regression, marginal-effect contrast tables, per-topic coherence values, and analysis code promised in the manuscript. It also supplies topic prevalences, representative words, ten candidate-model summaries, the recorded search queries, and an article manifest without abstracts.
 
@@ -39,6 +39,6 @@ PDFs, abstracts, extracted full text, database exports and fitted model objects 
 
 ## Citation and license
 
-Use [CITATION.cff](CITATION.cff) to credit the three authors for this code/results package. The manuscript has no publication DOI or journal citation recorded here; those can be added after publication.
+Use [CITATION.cff](CITATION.cff) to credit the three authors for this code/results package. To cite the paper itself, use the preferred citation in the same file; its DOI, volume and pages will be added once it is published.
 
 Original code, reference results and documentation are released under [MIT](LICENSE). The generated `renv/activate.R` bootstrap is redistributed unchanged under its own MIT license, copyright 2021 RStudio, PBC (now Posit); its notice is reproduced in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). External dependencies and reader-supplied article PDFs retain their own licenses.
