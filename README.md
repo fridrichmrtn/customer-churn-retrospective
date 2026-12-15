@@ -39,6 +39,6 @@ PDFs, abstracts, extracted full text, database exports and fitted model objects 
 
 ## Citation and license
 
-Use [CITATION.cff](CITATION.cff) to credit the three authors for this code/results package. To cite the paper itself, use the preferred citation in the same file; its DOI, volume and pages will be added once it is published.
+Use [CITATION.cff](CITATION.cff) to credit the three authors for this code/results package. To cite the paper itself, use the title, authors and journal given above; its DOI, volume and pages will be added here once it is published.
 
 Original code, reference results and documentation are released under [MIT](LICENSE). The generated `renv/activate.R` bootstrap is redistributed unchanged under its own MIT license, copyright 2021 RStudio, PBC (now Posit); its notice is reproduced in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). External dependencies and reader-supplied article PDFs retain their own licenses.

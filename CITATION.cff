@@ -1,7 +1,7 @@
 cff-version: 1.2.0
-message: "If you use this code or the reference results, please cite the paper (preferred citation below) or this research package."
+message: "If you use this code or the reference results, please cite this research package."
 type: software
-title: "Two Decades in Review: A Structural Topic Modeling Exploration of Customer Churn Prediction Research — research package"
+title: "Customer churn retrospective"
 authors:
   - family-names: Fridrich
     given-names: Martin
@@ -12,15 +12,3 @@ authors:
 abstract: "Code and reference results for the paper accepted for publication in Periodica Polytechnica Social and Management Sciences."
 repository-code: "https://github.com/fridrichmrtn/customer-churn-retrospective"
 license: MIT
-preferred-citation:
-  type: article
-  title: "Two Decades in Review: A Structural Topic Modeling Exploration of Customer Churn Prediction Research"
-  authors:
-    - family-names: Fridrich
-      given-names: Martin
-    - family-names: Doubravský
-      given-names: Karel
-    - family-names: Dostál
-      given-names: Petr
-  journal: "Periodica Polytechnica Social and Management Sciences"
-  status: in-press
